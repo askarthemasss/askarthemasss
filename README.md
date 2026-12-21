@@ -4,13 +4,13 @@
 ┌──────────────────────────────────────────────────────────────┐
 │  DEPLOYMENT BRIEF                                            │
 │  operator     Mohamed Askar                                  │
-│  role         Frontend Engineer → Forward Deployed Engineer  │
+│  role         Senior Frontend · AI Engineer · Forward Deployed │
 │  theater      Chennai · remote · customer systems            │
 │  status       shipping products · building in public         │
 └──────────────────────────────────────────────────────────────┘
 ```
 
-**5 years shipping enterprise frontends. Building AI-powered products and systems that survive real data.**
+**Senior Frontend Developer · AI Engineer · Forward Deployed — 5 years shipping enterprise frontends and building AI-powered products and systems that survive real data.**
 
 [![X](https://img.shields.io/badge/%F0%9D%95%8F%20%40askarthemass-0f0f0f?style=for-the-badge&logo=x&logoColor=white)](https://x.com/askarthemass)
 [![YouTube](https://img.shields.io/badge/%E2%96%B6%20%40askarcodes-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@askarcodes)
@@ -43,10 +43,11 @@
 
 | Layer | What I use day to day |
 |-------|------------------------|
-| **Frontend** | Angular, TypeScript, RxJS, Signals, Tailwind, Jest |
-| **GenAI** | Prompt engineering, context engineering, RAG, agents, MCP, evals, Copilot |
-| **Backend & data** | Python, FastAPI, C# / .NET, REST, SQL |
-| **Ship** | Vercel, Docker, GitHub Actions |
+| **Frontend** | Angular 20+, TypeScript, RxJS, NgRx, Signals, Angular Material, Tailwind, Jest |
+| **GenAI** | Prompt & context engineering, RAG, vector search, agents, MCP, evals, workflows |
+| **Backend & data** | Python, FastAPI, REST APIs, SQL, C# / .NET Core (learning) |
+| **AI-assisted** | GitHub Copilot, Claude Code, Cursor, Figma MCP |
+| **Ship** | Vercel, Docker, GitHub Actions, Azure DevOps, Jenkins, CI/CD |
 
 <div align="center">
 
@@ -69,6 +70,56 @@
 ## Projects
 
 <table>
+<tr>
+<td width="50%" valign="top">
+
+### ozzlo
+Cinematic AI video production studio
+
+AI video clips with synchronised audio, start-frame conditioning, extension and multi-turn editing. Angular, TypeScript, Express, Gemini, Firebase.
+
+![Building](https://img.shields.io/badge/%E2%97%8F%20BUILDING-f59e0b?style=flat-square)
+![GenAI](https://img.shields.io/badge/GenAI-6366F1?style=flat-square)
+![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white)
+
+</td>
+<td width="50%" valign="top">
+
+### lector
+Hands-free AI voice tutor
+
+Teaches from documentation MCP servers — ask out loud, learn from the docs. Angular, TypeScript, Gemini, MCP SDK, Firebase, Express.
+
+![Building](https://img.shields.io/badge/%E2%97%8F%20BUILDING-f59e0b?style=flat-square)
+![MCP](https://img.shields.io/badge/MCP-6366F1?style=flat-square)
+![GenAI](https://img.shields.io/badge/GenAI-6366F1?style=flat-square)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### RoleMentor AI
+**[rolementor.lovable.app](https://rolementor.lovable.app)**
+
+Structured AI conversations for career transitions, skill gaps, and role clarity.
+
+![Live](https://img.shields.io/badge/%E2%97%8F%20LIVE-22c55e?style=flat-square)
+![AI](https://img.shields.io/badge/GenAI-6366F1?style=flat-square)
+
+</td>
+<td width="50%" valign="top">
+
+### lumina
+**[repo](https://github.com/askarthemasss/lumina)**
+
+Native macOS search and RAG over your local files — fast, private, on-device. Swift.
+
+![Swift](https://img.shields.io/badge/Swift-F05138?style=flat-square&logo=swift&logoColor=white)
+![RAG](https://img.shields.io/badge/RAG-6366F1?style=flat-square)
+
+</td>
+</tr>
 <tr>
 <td width="50%" valign="top">
 
@@ -110,13 +161,12 @@ Fast link-in-bio builder. Portfolio, socials, projects — one link, loads insta
 </td>
 <td width="50%" valign="top">
 
-### RoleMentor AI
-**[rolementor.lovable.app](https://rolementor.lovable.app)**
+### More
+**[askar-codes.vercel.app](https://askar-codes.vercel.app)**
 
-Structured AI conversations for career transitions, skill gaps, and role clarity.
+Full portfolio — experience, skills, awards and everything I'm building in public.
 
-![Live](https://img.shields.io/badge/%E2%97%8F%20LIVE-22c55e?style=flat-square)
-![AI](https://img.shields.io/badge/GenAI-6366F1?style=flat-square)
+![Portfolio](https://img.shields.io/badge/Portfolio-6366F1?style=flat-square)
 
 </td>
 </tr>
@@ -143,14 +193,14 @@ Content on **[X @askarthemass](https://x.com/askarthemass)** and **[YouTube @ask
 ## Experience
 
 **Agilysys** — Software Analyst · Apr 2023 – Present  
-Enterprise hospitality frontends · AngularJS → modern Angular platform rewrite · multi-property systems  
+Enterprise hospitality frontends · Angular 20+ · AngularJS → modern Angular platform rewrite · multi-property systems  
 Awards: **Super Squad** · **Team Player**
 
 **Zappyworks** — Intern → Member Technical Staff · Sept 2021 – Apr 2023  
 Zoho ecosystem apps · REST pipelines · procurement & ledger sync
 
 **Microsoft Pro Badge: GitHub Copilot — Proficient**  
-[View on Credly](https://www.credly.com/badges/b92b3514-aa52-4cfd-b99c-b06111af2147/public_url)
+[View on Credly](https://www.credly.com/badges/b92b3514-aa52-4cfd-b99c-b06111af2147/linked_in?t=tnzcxl)
 
 ---
 
@@ -158,16 +208,34 @@ Zoho ecosystem apps · REST pipelines · procurement & ledger sync
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=askarthemasss&show_icons=true&theme=radical&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=F472B6&text_color=E2E8F0&ring_color=A78BFA" height="165" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=askarthemasss&layout=compact&theme=radical&hide_border=true&bg_color=0D1117&title_color=A78BFA&text_color=E2E8F0" height="165" />
+<a href="https://github.com/askarthemasss"><img alt="GitHub stats" src="https://gitshine.com/api?username=askarthemasss&show_icons=true&theme=radical&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=F472B6&text_color=E2E8F0&ring_color=A78BFA" height="165" /></a>
+<a href="https://github.com/askarthemasss?tab=repositories"><img alt="Top languages" src="https://gitshine.com/api/top-langs/?username=askarthemasss&layout=compact&theme=radical&hide_border=true&bg_color=0D1117&title_color=A78BFA&text_color=E2E8F0" height="165" /></a>
 
 <br/>
 
-<img src="https://streak-stats.demolab.com?user=askarthemasss&theme=radical&hide_border=true&background=0D1117&ring=A78BFA&fire=F472B6&currStreakLabel=A78BFA" width="55%" />
+<a href="https://github.com/askarthemasss"><img alt="GitHub streak" src="https://streak-stats.demolab.com?user=askarthemasss&theme=radical&hide_border=true&background=0D1117&ring=A78BFA&fire=F472B6&currStreakLabel=A78BFA" width="55%" /></a>
 
 <br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=askarthemasss&theme=react-dark&bg_color=0D1117&color=A78BFA&line=F472B6&point=E2E8F0&area=true&hide_border=true" width="90%" />
+<a href="https://github.com/askarthemasss"><img src="https://gitshine.com/graph?username=askarthemasss&theme=react-dark&bg_color=0D1117&color=A78BFA&line=F472B6&point=E2E8F0&area=true&hide_border=true" width="90%" alt="Contribution activity graph" /></a>
+
+<br/>
+
+<a href="https://github.com/askarthemasss"><img src="https://gitshine.com/trophy?username=askarthemasss&theme=radical&no-frame=true&margin-w=15" width="90%" alt="GitHub trophies" /></a>
+
+<br/>
+
+<a href="https://github.com/askarthemasss"><img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=askarthemasss&theme=radical" width="90%" alt="Profile details" /></a>
+
+<br/>
+
+<a href="https://github.com/askarthemasss?tab=repositories"><img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=askarthemasss&theme=radical" width="44%" alt="Repositories per language" /></a>
+<a href="https://github.com/askarthemasss"><img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=askarthemasss&theme=radical" width="44%" alt="Most commit language" /></a>
+
+<br/>
+
+<a href="https://github.com/askarthemasss"><img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=askarthemasss&theme=radical&utcOffset=5.5" width="44%" alt="Productive time (IST)" /></a>
+<a href="https://leetcode.com/u/askarthemasss/"><img src="https://leetcard.jacoblin.cool/askarthemasss?theme=dark&font=Inter&ext=heatmap" width="44%" alt="LeetCode stats" /></a>
 
 </div>
 
