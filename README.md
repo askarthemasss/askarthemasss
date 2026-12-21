@@ -208,34 +208,34 @@ Zoho ecosystem apps · REST pipelines · procurement & ledger sync
 
 <div align="center">
 
-<img src="https://gitshine.com/api?username=askarthemasss&show_icons=true&theme=radical&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=F472B6&text_color=E2E8F0&ring_color=A78BFA" height="165" />
-<img src="https://gitshine.com/api/top-langs/?username=askarthemasss&layout=compact&theme=radical&hide_border=true&bg_color=0D1117&title_color=A78BFA&text_color=E2E8F0" height="165" />
+<a href="https://github.com/askarthemasss"><img alt="GitHub stats" src="https://gitshine.com/api?username=askarthemasss&show_icons=true&theme=radical&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=F472B6&text_color=E2E8F0&ring_color=A78BFA" height="165" /></a>
+<a href="https://github.com/askarthemasss?tab=repositories"><img alt="Top languages" src="https://gitshine.com/api/top-langs/?username=askarthemasss&layout=compact&theme=radical&hide_border=true&bg_color=0D1117&title_color=A78BFA&text_color=E2E8F0" height="165" /></a>
 
 <br/>
 
-<img src="https://streak-stats.demolab.com?user=askarthemasss&theme=radical&hide_border=true&background=0D1117&ring=A78BFA&fire=F472B6&currStreakLabel=A78BFA" width="55%" />
+<a href="https://github.com/askarthemasss"><img alt="GitHub streak" src="https://streak-stats.demolab.com?user=askarthemasss&theme=radical&hide_border=true&background=0D1117&ring=A78BFA&fire=F472B6&currStreakLabel=A78BFA" width="55%" /></a>
 
 <br/>
 
-<img src="https://gitshine.com/graph?username=askarthemasss&theme=react-dark&bg_color=0D1117&color=A78BFA&line=F472B6&point=E2E8F0&area=true&hide_border=true" width="90%" alt="Contribution activity graph" />
+<a href="https://github.com/askarthemasss"><img src="https://gitshine.com/graph?username=askarthemasss&theme=react-dark&bg_color=0D1117&color=A78BFA&line=F472B6&point=E2E8F0&area=true&hide_border=true" width="90%" alt="Contribution activity graph" /></a>
 
 <br/>
 
-<img src="https://gitshine.com/trophy?username=askarthemasss&theme=radical&no-frame=true&margin-w=15" width="90%" alt="GitHub trophies" />
+<a href="https://github.com/askarthemasss"><img src="https://gitshine.com/trophy?username=askarthemasss&theme=radical&no-frame=true&margin-w=15" width="90%" alt="GitHub trophies" /></a>
 
 <br/>
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=askarthemasss&theme=radical" width="90%" alt="Profile details" />
+<a href="https://github.com/askarthemasss"><img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=askarthemasss&theme=radical" width="90%" alt="Profile details" /></a>
 
 <br/>
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=askarthemasss&theme=radical" width="44%" alt="Repositories per language" />
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=askarthemasss&theme=radical" width="44%" alt="Most commit language" />
+<a href="https://github.com/askarthemasss?tab=repositories"><img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=askarthemasss&theme=radical" width="44%" alt="Repositories per language" /></a>
+<a href="https://github.com/askarthemasss"><img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=askarthemasss&theme=radical" width="44%" alt="Most commit language" /></a>
 
 <br/>
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=askarthemasss&theme=radical&utcOffset=5.5" width="44%" alt="Productive time (IST)" />
-<img src="https://leetcard.jacoblin.cool/askarthemasss?theme=dark&font=Inter&ext=heatmap" width="44%" alt="LeetCode stats" />
+<a href="https://github.com/askarthemasss"><img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=askarthemasss&theme=radical&utcOffset=5.5" width="44%" alt="Productive time (IST)" /></a>
+<a href="https://leetcode.com/u/askarthemasss/"><img src="https://leetcard.jacoblin.cool/askarthemasss?theme=dark&font=Inter&ext=heatmap" width="44%" alt="LeetCode stats" /></a>
 
 </div>
 
