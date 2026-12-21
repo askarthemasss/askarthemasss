@@ -208,8 +208,8 @@ Zoho ecosystem apps · REST pipelines · procurement & ledger sync
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=askarthemasss&show_icons=true&theme=radical&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=F472B6&text_color=E2E8F0&ring_color=A78BFA" height="165" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=askarthemasss&layout=compact&theme=radical&hide_border=true&bg_color=0D1117&title_color=A78BFA&text_color=E2E8F0" height="165" />
+<img src="https://gitshine.com/api?username=askarthemasss&show_icons=true&theme=radical&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=F472B6&text_color=E2E8F0&ring_color=A78BFA" height="165" />
+<img src="https://gitshine.com/api/top-langs/?username=askarthemasss&layout=compact&theme=radical&hide_border=true&bg_color=0D1117&title_color=A78BFA&text_color=E2E8F0" height="165" />
 
 <br/>
 
@@ -217,7 +217,25 @@ Zoho ecosystem apps · REST pipelines · procurement & ledger sync
 
 <br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=askarthemasss&theme=react-dark&bg_color=0D1117&color=A78BFA&line=F472B6&point=E2E8F0&area=true&hide_border=true" width="90%" />
+<img src="https://gitshine.com/graph?username=askarthemasss&theme=react-dark&bg_color=0D1117&color=A78BFA&line=F472B6&point=E2E8F0&area=true&hide_border=true" width="90%" alt="Contribution activity graph" />
+
+<br/>
+
+<img src="https://gitshine.com/trophy?username=askarthemasss&theme=radical&no-frame=true&margin-w=15" width="90%" alt="GitHub trophies" />
+
+<br/>
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=askarthemasss&theme=radical" width="90%" alt="Profile details" />
+
+<br/>
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=askarthemasss&theme=radical" width="44%" alt="Repositories per language" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=askarthemasss&theme=radical" width="44%" alt="Most commit language" />
+
+<br/>
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=askarthemasss&theme=radical&utcOffset=5.5" width="44%" alt="Productive time (IST)" />
+<img src="https://leetcard.jacoblin.cool/askarthemasss?theme=dark&font=Inter&ext=heatmap" width="44%" alt="LeetCode stats" />
 
 </div>
 
