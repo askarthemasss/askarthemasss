@@ -124,7 +124,7 @@ Native macOS search and RAG over your local files — fast, private, on-device. 
 <td width="50%" valign="top">
 
 ### DevToolbox
-**[dev-essentials-hub.vercel.app](https://dev-essentials-hub.vercel.app)** · [repo](https://github.com/askarthemasss/dev-essentials-hub)
+**[devtoolbox-hub.vercel.app](https://devtoolbox-hub.vercel.app)** · [repo](https://github.com/askarthemasss/dev-essentials-hub)
 
 129 browser-based developer utilities in one private workspace — JSON, JWT, regex, CSS, cron, hashes, converters and more. Zero uploads, no accounts, no telemetry.
 
@@ -137,7 +137,7 @@ Native macOS search and RAG over your local files — fast, private, on-device. 
 <td width="50%" valign="top">
 
 ### Sigil
-**[profile-flair-studio.vercel.app](https://profile-flair-studio.vercel.app)** · [repo](https://github.com/askarthemasss/profile-flair-studio)
+**[sigil-profile.vercel.app](https://sigil-profile.vercel.app)** · [repo](https://github.com/askarthemasss/profile-flair-studio)
 
 Nine living GitHub profile cards — stats, streak, languages, heatmap, skyline, activity, achievements, repo, banner. One design language. MIT.
 
