@@ -14,7 +14,7 @@
 
 [![X](https://img.shields.io/badge/%F0%9D%95%8F%20%40askarthemass-0f0f0f?style=for-the-badge&logo=x&logoColor=white)](https://x.com/askarthemass)
 [![YouTube](https://img.shields.io/badge/%E2%96%B6%20%40askarcodes-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@askarcodes)
-[![Portfolio](https://img.shields.io/badge/Portfolio-6366F1?style=for-the-badge)](https://askar-codes.vercel.app)
+[![Portfolio](https://img.shields.io/badge/Portfolio-6366F1?style=for-the-badge)](https://askar-codes.pages.dev)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mohamed-askar-a-9370a1b2/)
 [![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/askarthemasss/)
 
@@ -162,7 +162,7 @@ Fast link-in-bio builder. Portfolio, socials, projects — one link, loads insta
 <td width="50%" valign="top">
 
 ### More
-**[askar-codes.vercel.app](https://askar-codes.vercel.app)**
+**[askar-codes.pages.dev](https://askar-codes.pages.dev)** · mirror: [askar-codes.vercel.app](https://askar-codes.vercel.app)
 
 Full portfolio — experience, skills, awards and everything I'm building in public.
 
@@ -247,7 +247,7 @@ Zoho ecosystem apps · REST pipelines · procurement & ledger sync
 
 [![X](https://img.shields.io/badge/X-0f0f0f?style=for-the-badge&logo=x&logoColor=white)](https://x.com/askarthemass)
 [![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@askarcodes)
-[![Portfolio](https://img.shields.io/badge/Portfolio-6366F1?style=for-the-badge)](https://askar-codes.vercel.app)
+[![Portfolio](https://img.shields.io/badge/Portfolio-6366F1?style=for-the-badge)](https://askar-codes.pages.dev)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mohamedaskar476@gmail.com)
 
 </div>
