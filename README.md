@@ -124,7 +124,7 @@ Native macOS search and RAG over your local files — fast, private, on-device. 
 <td width="50%" valign="top">
 
 ### DevToolbox
-**[devtoolbox-hub.vercel.app](https://devtoolbox-hub.vercel.app)** · [repo](https://github.com/askarthemasss/dev-essentials-hub)
+**[devtoolbox-hub.pages.dev](https://devtoolbox-hub.pages.dev)** · [repo](https://github.com/askarthemasss/dev-essentials-hub)
 
 129 browser-based developer utilities in one private workspace — JSON, JWT, regex, CSS, cron, hashes, converters and more. Zero uploads, no accounts, no telemetry.
 
