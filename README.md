@@ -124,7 +124,7 @@ Native macOS search and RAG over your local files — fast, private, on-device. 
 <td width="50%" valign="top">
 
 ### AIToolbox
-**[devtoolbox-hub.pages.dev](https://devtoolbox-hub.pages.dev)** · [repo](https://github.com/askarthemasss/devtoolbox)
+**[devtoolbox-hub.pages.dev](https://devtoolbox-hub.pages.dev)** (primary) · [repo](https://github.com/askarthemasss/devtoolbox)
 
 129 browser utilities, 37 callable local MCP operations, 324 readable MCP resources and five workflow prompts. Local-first tools for developers and AI agents; no hosted execution endpoint or account. MCP host privacy policies still apply. [Agent Hub](https://devtoolbox-hub.pages.dev/agents).
 
@@ -137,7 +137,7 @@ Native macOS search and RAG over your local files — fast, private, on-device. 
 <td width="50%" valign="top">
 
 ### Sigil
-**[sigil-profile.vercel.app](https://sigil-profile.vercel.app)** · [repo](https://github.com/askarthemasss/sigil)
+**[sigil-cvt.pages.dev](https://sigil-cvt.pages.dev)** (primary) · [repo](https://github.com/askarthemasss/sigil)
 
 Thirteen living GitHub profile cards, including stats, streak, languages, heatmap, skyline, activity, achievements, repository, banner, constellation, almanac, pinned ledger and rhythm dial. Browser studio and GitHub Action; MIT.
 
@@ -162,7 +162,7 @@ Link-in-bio profiles and a Developer’s Arena for project showcases, demos, rep
 <td width="50%" valign="top">
 
 ### More
-**[askar-codes.pages.dev](https://askar-codes.pages.dev)** · mirror: [askar-codes.vercel.app](https://askar-codes.vercel.app)
+**[askar-codes.pages.dev](https://askar-codes.pages.dev)** (primary) · legacy: [askar-codes.vercel.app](https://askar-codes.vercel.app) (redirect pending)
 
 Full portfolio — experience, skills, awards and everything I'm building in public.
 
