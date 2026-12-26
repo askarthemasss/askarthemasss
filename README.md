@@ -73,10 +73,10 @@
 <tr>
 <td width="50%" valign="top">
 
-### ozzlo
+### Ozzlo
 Cinematic AI video production studio
 
-AI video clips with synchronised audio, start-frame conditioning, extension and multi-turn editing. Angular, TypeScript, Express, Gemini, Firebase.
+AI video production studio with project and take management, a model capability catalog, reusable Elements, timeline editing and credit-based rendering. Angular, TypeScript, Express, Gemini, Firebase Auth and PostgreSQL. Private Google AI Studio preview; not a public release.
 
 ![Building](https://img.shields.io/badge/%E2%97%8F%20BUILDING-f59e0b?style=flat-square)
 ![GenAI](https://img.shields.io/badge/GenAI-6366F1?style=flat-square)
@@ -85,10 +85,10 @@ AI video clips with synchronised audio, start-frame conditioning, extension and 
 </td>
 <td width="50%" valign="top">
 
-### lector
+### Lector
 Hands-free AI voice tutor
 
-Teaches from documentation MCP servers — ask out loud, learn from the docs. Angular, TypeScript, Gemini, MCP SDK, Firebase, Express.
+Audio-first technical learning grounded in official documentation MCP servers, with structured lessons, live voice, read-along TTS, Q&A and saved progress after sign-in. Angular, TypeScript, Gemini, MCP SDK, Firebase, Express. Private preview.
 
 ![Building](https://img.shields.io/badge/%E2%97%8F%20BUILDING-f59e0b?style=flat-square)
 ![MCP](https://img.shields.io/badge/MCP-6366F1?style=flat-square)
@@ -123,10 +123,10 @@ Native macOS search and RAG over your local files — fast, private, on-device. 
 <tr>
 <td width="50%" valign="top">
 
-### DevToolbox
-**[devtoolbox-hub.pages.dev](https://devtoolbox-hub.pages.dev)** · [repo](https://github.com/askarthemasss/dev-essentials-hub)
+### AIToolbox
+**[devtoolbox-hub.pages.dev](https://devtoolbox-hub.pages.dev)** · [repo](https://github.com/askarthemasss/devtoolbox)
 
-129 browser-based developer utilities in one private workspace — JSON, JWT, regex, CSS, cron, hashes, converters and more. Zero uploads, no accounts, no telemetry.
+129 browser utilities, 37 callable local MCP operations, 324 readable MCP resources and five workflow prompts. Local-first tools for developers and AI agents; no hosted execution endpoint or account. MCP host privacy policies still apply. [Agent Hub](https://devtoolbox-hub.pages.dev/agents).
 
 ![Live](https://img.shields.io/badge/%E2%97%8F%20LIVE-22c55e?style=flat-square)
 ![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
@@ -137,9 +137,9 @@ Native macOS search and RAG over your local files — fast, private, on-device. 
 <td width="50%" valign="top">
 
 ### Sigil
-**[sigil-profile.vercel.app](https://sigil-profile.vercel.app)** · [repo](https://github.com/askarthemasss/profile-flair-studio)
+**[sigil-profile.vercel.app](https://sigil-profile.vercel.app)** · [repo](https://github.com/askarthemasss/sigil)
 
-Nine living GitHub profile cards — stats, streak, languages, heatmap, skyline, activity, achievements, repo, banner. One design language. MIT.
+Thirteen living GitHub profile cards, including stats, streak, languages, heatmap, skyline, activity, achievements, repository, banner, constellation, almanac, pinned ledger and rhythm dial. Browser studio and GitHub Action; MIT.
 
 ![Live](https://img.shields.io/badge/%E2%97%8F%20LIVE-22c55e?style=flat-square)
 ![TypeScript](https://img.shields.io/badge/TS-3178C6?style=flat-square&logo=typescript&logoColor=white)
@@ -153,7 +153,7 @@ Nine living GitHub profile cards — stats, streak, languages, heatmap, skyline,
 ### LTReee
 **[ltreee.app](https://ltreee.app)**
 
-Fast link-in-bio builder. Portfolio, socials, projects — one link, loads instantly.
+Link-in-bio profiles and a Developer’s Arena for project showcases, demos, repositories, embeddable widgets and analytics.
 
 ![Live](https://img.shields.io/badge/%E2%97%8F%20LIVE-22c55e?style=flat-square)
 ![Vercel](https://img.shields.io/badge/Vercel-000?style=flat-square&logo=vercel&logoColor=white)
