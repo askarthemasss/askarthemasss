@@ -102,7 +102,7 @@ Audio-first technical learning grounded in official documentation MCP servers, w
 ### RoleMentor AI
 **[rolementor.lovable.app](https://rolementor.lovable.app)**
 
-Structured AI conversations for career transitions, skill gaps, and role clarity.
+Role-specific preparation guides with streamed Markdown, optional evidence research, authenticated report history and print export.
 
 ![Live](https://img.shields.io/badge/%E2%97%8F%20LIVE-22c55e?style=flat-square)
 ![AI](https://img.shields.io/badge/GenAI-6366F1?style=flat-square)
@@ -126,7 +126,7 @@ Native macOS search and RAG over your local files — fast, private, on-device. 
 ### AIToolbox
 **[devtoolbox-hub.pages.dev](https://devtoolbox-hub.pages.dev)** (primary) · [repo](https://github.com/askarthemasss/devtoolbox)
 
-129 browser utilities, 37 callable local MCP operations, 324 readable MCP resources and five workflow prompts. Local-first tools for developers and AI agents; no hosted execution endpoint or account. MCP host privacy policies still apply. [Agent Hub](https://devtoolbox-hub.pages.dev/agents).
+129 browser utilities, 37 deterministic MCP operations, four opt-in Social operations, 328 readable MCP resources and five workflow prompts. Local-first tools for developers and AI agents; no hosted execution endpoint or account. MCP host privacy policies still apply. [Agent Hub](https://devtoolbox-hub.pages.dev/agents).
 
 ![Live](https://img.shields.io/badge/%E2%97%8F%20LIVE-22c55e?style=flat-square)
 ![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
@@ -156,17 +156,36 @@ Thirteen living GitHub profile cards, including stats, streak, languages, heatma
 Link-in-bio profiles and a Developer’s Arena for project showcases, demos, repositories, embeddable widgets and analytics.
 
 ![Live](https://img.shields.io/badge/%E2%97%8F%20LIVE-22c55e?style=flat-square)
-![Vercel](https://img.shields.io/badge/Vercel-000?style=flat-square&logo=vercel&logoColor=white)
+![Lovable](https://img.shields.io/badge/Lovable-hosted-6366F1?style=flat-square)
 
 </td>
 <td width="50%" valign="top">
 
+### Auvrez
+**[Public repo](https://github.com/askarthemasss/auvrez)**
+
+Agent-first integration harness and persistent-agent pilot with scoped MCP capabilities, reviewed approvals, durable execution receipts and independent readback. TypeScript, Node.js, Mastra, MCP and SQLite. Local pilot; no hosted service or commercial differentiation claim.
+
+![Local pilot](https://img.shields.io/badge/LOCAL-PILOT-f59e0b?style=flat-square)
+![MCP](https://img.shields.io/badge/MCP-6366F1?style=flat-square)
+![MIT](https://img.shields.io/badge/MIT-gray?style=flat-square)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
 ### More
-**[askar-codes.pages.dev](https://askar-codes.pages.dev)** (primary) · legacy: [askar-codes.vercel.app](https://askar-codes.vercel.app) (redirect pending)
+**[askar-codes.pages.dev](https://askar-codes.pages.dev)** (primary) · legacy: [askar-codes.vercel.app](https://askar-codes.vercel.app) (temporary redirect active)
 
 Full portfolio — experience, skills, awards and everything I'm building in public.
 
 ![Portfolio](https://img.shields.io/badge/Portfolio-6366F1?style=flat-square)
+
+</td>
+<td width="50%" valign="top">
+
+Explore the source, CI and architecture diagrams in each public repository. Private previews and local pilots are labelled separately from released apps.
 
 </td>
 </tr>
