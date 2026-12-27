@@ -10,7 +10,7 @@
 └──────────────────────────────────────────────────────────────┘
 ```
 
-**Senior Frontend Developer · AI Engineer · Forward Deployed — 5 years shipping enterprise frontends and building AI-powered products and systems that survive real data.**
+**Senior Frontend Developer · AI Engineer · Forward Deployed — 4.5+ years of professional experience (excluding internship), shipping enterprise frontends and building AI-powered products.**
 
 [![X](https://img.shields.io/badge/%F0%9D%95%8F%20%40askarthemass-0f0f0f?style=for-the-badge&logo=x&logoColor=white)](https://x.com/askarthemass)
 [![YouTube](https://img.shields.io/badge/%E2%96%B6%20%40askarcodes-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@askarcodes)
@@ -219,7 +219,7 @@ Content on **[X @askarthemass](https://x.com/askarthemass)** and **[YouTube @ask
 
 ## Experience
 
-**Agilysys** — Software Analyst · Apr 2023 – Present  
+**Enterprise hospitality software company** — Software Analyst · Apr 2023 – Present  
 Enterprise hospitality frontends · Angular 20+ · AngularJS → modern Angular platform rewrite · multi-property systems  
 Awards: **Super Squad** · **Team Player**
 
