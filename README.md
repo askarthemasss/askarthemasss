@@ -110,10 +110,10 @@ Role-specific preparation guides with streamed Markdown, optional evidence resea
 </td>
 <td width="50%" valign="top">
 
-### lumina
+### Lumina
 **[repo](https://github.com/askarthemasss/lumina)**
 
-Native macOS search and RAG over your local files — fast, private, on-device. Swift.
+Native macOS search and RAG over your local files — private, on-device search with local inference and cited answers. Swift; not a hosted web app.
 
 ![Swift](https://img.shields.io/badge/Swift-F05138?style=flat-square&logo=swift&logoColor=white)
 ![RAG](https://img.shields.io/badge/RAG-6366F1?style=flat-square)
@@ -165,7 +165,7 @@ Agent-first integration harness and persistent-agent pilot with scoped MCP capab
 ### Proof-of-Fit
 **[Public repo](https://github.com/askarthemasss/proof-of-fit)**
 
-Local integration acceptance evidence workbench: validate archived actual Gitea receipts, replay version-aware drift and save tenant-scoped assessments using Angular, FastAPI and PostgreSQL. Historical evidence only; no hosted service or live AI evaluator.
+Local integration acceptance evidence workbench with archived Gitea receipts, version-aware drift replay, tenant-scoped assessments, cited lexical and optional local hybrid retrieval, approval-gated scripted MCP notes, measured execution metrics and durable indexing jobs. Angular, FastAPI and PostgreSQL. Historical evidence only; no hosted service, generated answers or live AI evaluator.
 
 ![Local pilot](https://img.shields.io/badge/LOCAL-PILOT-f59e0b?style=flat-square)
 ![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white)
