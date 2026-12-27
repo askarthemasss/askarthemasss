@@ -150,6 +150,33 @@ Thirteen living GitHub profile cards, including stats, streak, languages, heatma
 <tr>
 <td width="50%" valign="top">
 
+### Auvrez
+**[Public repo](https://github.com/askarthemasss/auvrez)**
+
+Agent-first integration harness and persistent-agent pilot with scoped MCP capabilities, reviewed approvals, durable execution receipts and independent readback. TypeScript, Node.js, Mastra, MCP and SQLite. Local pilot; no hosted service or commercial differentiation claim.
+
+![Local pilot](https://img.shields.io/badge/LOCAL-PILOT-f59e0b?style=flat-square)
+![MCP](https://img.shields.io/badge/MCP-6366F1?style=flat-square)
+![MIT](https://img.shields.io/badge/MIT-gray?style=flat-square)
+
+</td>
+<td width="50%" valign="top">
+
+### Proof-of-Fit
+**[Public repo](https://github.com/askarthemasss/proof-of-fit)**
+
+Local integration acceptance evidence workbench: validate archived actual Gitea receipts, replay version-aware drift and save tenant-scoped assessments using Angular, FastAPI and PostgreSQL. Historical evidence only; no hosted service or live AI evaluator.
+
+![Local pilot](https://img.shields.io/badge/LOCAL-PILOT-f59e0b?style=flat-square)
+![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![MIT](https://img.shields.io/badge/MIT-gray?style=flat-square)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
 ### LTReee
 **[ltreee.app](https://ltreee.app)**
 
@@ -161,31 +188,12 @@ Link-in-bio profiles and a Developer’s Arena for project showcases, demos, rep
 </td>
 <td width="50%" valign="top">
 
-### Auvrez
-**[Public repo](https://github.com/askarthemasss/auvrez)**
-
-Agent-first integration harness and persistent-agent pilot with scoped MCP capabilities, reviewed approvals, durable execution receipts and independent readback. TypeScript, Node.js, Mastra, MCP and SQLite. Local pilot; no hosted service or commercial differentiation claim.
-
-![Local pilot](https://img.shields.io/badge/LOCAL-PILOT-f59e0b?style=flat-square)
-![MCP](https://img.shields.io/badge/MCP-6366F1?style=flat-square)
-![MIT](https://img.shields.io/badge/MIT-gray?style=flat-square)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
 ### More
 **[askar-codes.pages.dev](https://askar-codes.pages.dev)** (primary) · legacy: [askar-codes.vercel.app](https://askar-codes.vercel.app) (temporary redirect active)
 
 Full portfolio — experience, skills, awards and everything I'm building in public.
 
 ![Portfolio](https://img.shields.io/badge/Portfolio-6366F1?style=flat-square)
-
-</td>
-<td width="50%" valign="top">
-
-Explore the source, CI and architecture diagrams in each public repository. Private previews and local pilots are labelled separately from released apps.
 
 </td>
 </tr>
