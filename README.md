@@ -102,7 +102,7 @@ Audio-first technical learning grounded in official documentation MCP servers, w
 ### RoleMentor AI
 **[rolementor.lovable.app](https://rolementor.lovable.app)**
 
-Role-specific preparation guides with streamed Markdown, optional evidence research, authenticated report history and print export.
+Role-specific preparation guides with streamed Markdown, optional evidence research, authenticated report history and print export. Existing Lovable site is live; the latest repository safeguards and migrations are not verified in production.
 
 ![Live](https://img.shields.io/badge/%E2%97%8F%20LIVE-22c55e?style=flat-square)
 ![AI](https://img.shields.io/badge/GenAI-6366F1?style=flat-square)
@@ -139,7 +139,7 @@ Native macOS search and RAG over your local files — fast, private, on-device. 
 ### Sigil
 **[sigil-cvt.pages.dev](https://sigil-cvt.pages.dev)** (primary) · [repo](https://github.com/askarthemasss/sigil)
 
-Thirteen living GitHub profile cards, including stats, streak, languages, heatmap, skyline, activity, achievements, repository, banner, constellation, almanac, pinned ledger and rhythm dial. Browser studio and GitHub Action; MIT.
+Thirteen GitHub profile cards, including stats, streak, languages, heatmap, skyline, activity, achievements, repository, banner, constellation, almanac, pinned ledger and rhythm dial. The browser studio is live; the GitHub Action supports static SVG exports. The hosted render Worker is not deployed. MIT.
 
 ![Live](https://img.shields.io/badge/%E2%97%8F%20LIVE-22c55e?style=flat-square)
 ![TypeScript](https://img.shields.io/badge/TS-3178C6?style=flat-square&logo=typescript&logoColor=white)
@@ -180,7 +180,7 @@ Local integration acceptance evidence workbench: validate archived actual Gitea 
 ### LTReee
 **[ltreee.app](https://ltreee.app)**
 
-Link-in-bio profiles and a Developer’s Arena for project showcases, demos, repositories, embeddable widgets and analytics.
+Link-in-bio profiles and a Developer’s Arena for project showcases, demos, repositories, embeddable widgets and analytics. The existing Lovable-hosted site is live; the newer repository migrations and compatible hosted release remain deferred.
 
 ![Live](https://img.shields.io/badge/%E2%97%8F%20LIVE-22c55e?style=flat-square)
 ![Lovable](https://img.shields.io/badge/Lovable-hosted-6366F1?style=flat-square)
