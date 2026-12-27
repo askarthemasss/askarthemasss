@@ -10,7 +10,7 @@
 └──────────────────────────────────────────────────────────────┘
 ```
 
-**Senior Frontend Developer · AI Engineer · Forward Deployed — 5 years shipping enterprise frontends and building AI-powered products and systems that survive real data.**
+**Senior Frontend Developer · AI Engineer · Forward Deployed — 4.5+ years of professional experience (excluding internship), shipping enterprise frontends and building AI-powered products.**
 
 [![X](https://img.shields.io/badge/%F0%9D%95%8F%20%40askarthemass-0f0f0f?style=for-the-badge&logo=x&logoColor=white)](https://x.com/askarthemass)
 [![YouTube](https://img.shields.io/badge/%E2%96%B6%20%40askarcodes-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@askarcodes)
@@ -102,7 +102,7 @@ Audio-first technical learning grounded in official documentation MCP servers, w
 ### RoleMentor AI
 **[rolementor.lovable.app](https://rolementor.lovable.app)**
 
-Role-specific preparation guides with streamed Markdown, optional evidence research, authenticated report history and print export.
+Role-specific preparation guides with streamed Markdown, optional evidence research, authenticated report history and print export. Existing Lovable site is live; the latest repository safeguards and migrations are not verified in production.
 
 ![Live](https://img.shields.io/badge/%E2%97%8F%20LIVE-22c55e?style=flat-square)
 ![AI](https://img.shields.io/badge/GenAI-6366F1?style=flat-square)
@@ -110,10 +110,10 @@ Role-specific preparation guides with streamed Markdown, optional evidence resea
 </td>
 <td width="50%" valign="top">
 
-### lumina
+### Lumina
 **[repo](https://github.com/askarthemasss/lumina)**
 
-Native macOS search and RAG over your local files — fast, private, on-device. Swift.
+Native macOS search and RAG over your local files — private, on-device search with local inference and cited answers. Swift; not a hosted web app.
 
 ![Swift](https://img.shields.io/badge/Swift-F05138?style=flat-square&logo=swift&logoColor=white)
 ![RAG](https://img.shields.io/badge/RAG-6366F1?style=flat-square)
@@ -139,7 +139,7 @@ Native macOS search and RAG over your local files — fast, private, on-device. 
 ### Sigil
 **[sigil-cvt.pages.dev](https://sigil-cvt.pages.dev)** (primary) · [repo](https://github.com/askarthemasss/sigil)
 
-Thirteen living GitHub profile cards, including stats, streak, languages, heatmap, skyline, activity, achievements, repository, banner, constellation, almanac, pinned ledger and rhythm dial. Browser studio and GitHub Action; MIT.
+Thirteen GitHub profile cards, including stats, streak, languages, heatmap, skyline, activity, achievements, repository, banner, constellation, almanac, pinned ledger and rhythm dial. The browser studio is live; the GitHub Action supports static SVG exports. The hosted render Worker is not deployed. MIT.
 
 ![Live](https://img.shields.io/badge/%E2%97%8F%20LIVE-22c55e?style=flat-square)
 ![TypeScript](https://img.shields.io/badge/TS-3178C6?style=flat-square&logo=typescript&logoColor=white)
@@ -165,7 +165,7 @@ Agent-first integration harness and persistent-agent pilot with scoped MCP capab
 ### Proof-of-Fit
 **[Public repo](https://github.com/askarthemasss/proof-of-fit)**
 
-Local integration acceptance evidence workbench: validate archived actual Gitea receipts, replay version-aware drift and save tenant-scoped assessments using Angular, FastAPI and PostgreSQL. Historical evidence only; no hosted service or live AI evaluator.
+Local integration acceptance evidence workbench with archived Gitea receipts, version-aware drift replay, tenant-scoped assessments, cited lexical and optional local hybrid retrieval, approval-gated scripted MCP notes, measured execution metrics and durable indexing jobs. Angular, FastAPI and PostgreSQL. Historical evidence only; no hosted service, generated answers or live AI evaluator.
 
 ![Local pilot](https://img.shields.io/badge/LOCAL-PILOT-f59e0b?style=flat-square)
 ![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white)
@@ -180,7 +180,7 @@ Local integration acceptance evidence workbench: validate archived actual Gitea 
 ### LTReee
 **[ltreee.app](https://ltreee.app)**
 
-Link-in-bio profiles and a Developer’s Arena for project showcases, demos, repositories, embeddable widgets and analytics.
+Link-in-bio profiles and a Developer’s Arena for project showcases, demos, repositories, embeddable widgets and analytics. The existing Lovable-hosted site is live; the newer repository migrations and compatible hosted release remain deferred.
 
 ![Live](https://img.shields.io/badge/%E2%97%8F%20LIVE-22c55e?style=flat-square)
 ![Lovable](https://img.shields.io/badge/Lovable-hosted-6366F1?style=flat-square)
@@ -219,7 +219,7 @@ Content on **[X @askarthemass](https://x.com/askarthemass)** and **[YouTube @ask
 
 ## Experience
 
-**Agilysys** — Software Analyst · Apr 2023 – Present  
+**Enterprise hospitality software company** — Software Analyst · Apr 2023 – Present  
 Enterprise hospitality frontends · Angular 20+ · AngularJS → modern Angular platform rewrite · multi-property systems  
 Awards: **Super Squad** · **Team Player**
 
