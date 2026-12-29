@@ -40,139 +40,44 @@ Based in Chennai, India. Interested in AI Engineering and Forward-Deployed Engin
 
 **Also working with:** Angular Signals and Signal Forms, RxJS, NgRx, SQLite, Firebase, MCP SDKs, Jest, Chromium tests and Azure DevOps.
 
-## Projects
+## Selected products & open-source projects
 
-<table>
-<tr>
-<td width="50%" valign="top">
+### Live tools
 
-### Ozzlo
-Cinematic AI video production studio
+| Project | What it does | Source & access |
+| :--- | :--- | :--- |
+| **AIToolbox** | Local-first developer utilities and AI agent tooling: 129 browser tools, 37 deterministic local MCP operations and four opt-in social operations. The static browser app and local MCP runtime are separate. | [Website](https://devtoolbox-hub.pages.dev/) · [Agent Hub](https://devtoolbox-hub.pages.dev/agents) · [Source](https://github.com/askarthemasss/devtoolbox) |
+| **Velqora UI** | Angular component library and interactive docs: 36 standalone controls, 153 examples, Signals, Signal Forms and ControlValueAccessor support. Source and docs include the tested 0.3.2 candidate; npm publishes releases separately. | [Component studio](https://velqora-docs.pages.dev/) · [Guides](https://velqora-docs.pages.dev/components/) · [Source](https://github.com/askarthemasss/velqora-ui) · [npm](https://www.npmjs.com/package/velqora-ui) |
+| **Sigil** | Open-source GitHub profile-card studio with 13 visualizations and a browser-based public-data explorer. The GitHub Action supports static SVG export; the optional hosted render Worker is not deployed. | [Studio](https://sigil-cvt.pages.dev/) · [Source](https://github.com/askarthemasss/sigil) |
+| **Portfolio** | Angular static-prerendered portfolio with project case studies, technical writing, accessible and responsive layouts, and independent hosting. | [Cloudflare](https://askar-codes.pages.dev/) · [Vercel](https://askar-codes.vercel.app/) · [Source](https://github.com/askarthemasss/askar-portfolio) |
 
-AI video production studio with project and take management, a model capability catalog, reusable Elements, timeline editing and credit-based rendering. Angular, TypeScript, Express, Gemini, Firebase Auth and PostgreSQL. Private Google AI Studio preview; not a public release.
+<p>
+  <a href="https://github.com/askarthemasss/devtoolbox/actions/workflows/ci.yml"><img alt="AIToolbox CI" src="https://github.com/askarthemasss/devtoolbox/actions/workflows/ci.yml/badge.svg?branch=main"></a>
+  <a href="https://github.com/askarthemasss/velqora-ui/actions/workflows/ci.yml"><img alt="Velqora CI" src="https://github.com/askarthemasss/velqora-ui/actions/workflows/ci.yml/badge.svg?branch=main"></a>
+  <a href="https://www.npmjs.com/package/velqora-ui"><img alt="Velqora published npm version" src="https://img.shields.io/npm/v/velqora-ui?logo=npm&label=Velqora%20UI"></a>
+  <a href="https://github.com/askarthemasss/askar-portfolio/actions/workflows/ci.yml"><img alt="Portfolio CI" src="https://github.com/askarthemasss/askar-portfolio/actions/workflows/ci.yml/badge.svg?branch=main"></a>
+</p>
 
-![Building](https://img.shields.io/badge/%E2%97%8F%20BUILDING-f59e0b?style=flat-square)
-![GenAI](https://img.shields.io/badge/GenAI-6366F1?style=flat-square)
-![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white)
+### Local AI systems
 
-</td>
-<td width="50%" valign="top">
+| Project | Implemented capabilities | Access |
+| :--- | :--- | :--- |
+| **Proof-of-Fit** | Integration acceptance evidence workbench: archived release receipts, local hybrid retrieval and reranking, citations, tenant-scoped storage, approval-gated scripted MCP tools, durable jobs and execution metrics. Angular, FastAPI and PostgreSQL. | [Public source](https://github.com/askarthemasss/proof-of-fit) · Local only |
+| **Lumina** | Native macOS knowledge search and RAG over local files, with on-device retrieval, cited answers and optional local models. Swift. | [Public source](https://github.com/askarthemasss/lumina) · Local app |
+| **Auvrez + Persistent Agent Pilot** | Configurable local agent harness: MCP capabilities, persistent responsibilities, explicit approvals, typed receipts, independent readback and failure recovery. TypeScript, Mastra and SQLite. | [Public source](https://github.com/askarthemasss/auvrez) · Local pilot |
 
-### Lector
-Hands-free AI voice tutor
+Proof-of-Fit and Auvrez are reproducible local projects, not hosted AI services. Proof-of-Fit does not provide a live generative evaluator.
 
-Audio-first technical learning grounded in official documentation MCP servers, with structured lessons, live voice, read-along TTS, Q&A and saved progress after sign-in. Angular, TypeScript, Gemini, MCP SDK, Firebase, Express. Private preview.
+### Other publicly documented work
 
-![Building](https://img.shields.io/badge/%E2%97%8F%20BUILDING-f59e0b?style=flat-square)
-![MCP](https://img.shields.io/badge/MCP-6366F1?style=flat-square)
-![GenAI](https://img.shields.io/badge/GenAI-6366F1?style=flat-square)
+| Project | Scope |
+| :--- | :--- |
+| **Lector** | Private preview of a documentation-grounded AI voice tutor using MCP-backed learning workflows and saved progress. |
+| **Ozzlo** | Private preview of an AI video creation studio with multimodal generation workflows, project management and editing. |
+| **RoleMentor AI** | Role-specific interview preparation guides and practice; [existing public release](https://rolementor.lovable.app/). Latest repository changes are not verified in production. |
+| **LTReee** | Link-in-bio and developer showcase platform; [existing public release](https://ltreee.app/) · [Source](https://github.com/askarthemasss/ltreee). Newer migrations and compatible hosted rollout remain deferred. |
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### RoleMentor AI
-**[rolementor.lovable.app](https://rolementor.lovable.app)**
-
-Role-specific preparation guides with streamed Markdown, optional evidence research, authenticated report history and print export. Existing Lovable site is live; the latest repository safeguards and migrations are not verified in production.
-
-![Live](https://img.shields.io/badge/%E2%97%8F%20LIVE-22c55e?style=flat-square)
-![AI](https://img.shields.io/badge/GenAI-6366F1?style=flat-square)
-
-</td>
-<td width="50%" valign="top">
-
-### Lumina
-**[repo](https://github.com/askarthemasss/lumina)**
-
-Native macOS search and RAG over your local files — private, on-device search with local inference and cited answers. Swift; not a hosted web app.
-
-![Swift](https://img.shields.io/badge/Swift-F05138?style=flat-square&logo=swift&logoColor=white)
-![RAG](https://img.shields.io/badge/RAG-6366F1?style=flat-square)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### AIToolbox
-**[devtoolbox-hub.pages.dev](https://devtoolbox-hub.pages.dev)** (primary) · [repo](https://github.com/askarthemasss/devtoolbox)
-
-129 browser utilities, 37 deterministic MCP operations, four opt-in Social operations, 328 readable MCP resources and five workflow prompts. Local-first tools for developers and AI agents; no hosted execution endpoint or account. MCP host privacy policies still apply. [Agent Hub](https://devtoolbox-hub.pages.dev/agents).
-
-![Live](https://img.shields.io/badge/%E2%97%8F%20LIVE-22c55e?style=flat-square)
-![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TS-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![MIT](https://img.shields.io/badge/MIT-gray?style=flat-square)
-
-</td>
-<td width="50%" valign="top">
-
-### Sigil
-**[sigil-cvt.pages.dev](https://sigil-cvt.pages.dev)** (primary) · [repo](https://github.com/askarthemasss/sigil)
-
-Thirteen GitHub profile cards, including stats, streak, languages, heatmap, skyline, activity, achievements, repository, banner, constellation, almanac, pinned ledger and rhythm dial. The browser studio is live; the GitHub Action supports static SVG exports. The hosted render Worker is not deployed. MIT.
-
-![Live](https://img.shields.io/badge/%E2%97%8F%20LIVE-22c55e?style=flat-square)
-![TypeScript](https://img.shields.io/badge/TS-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![MIT](https://img.shields.io/badge/MIT-gray?style=flat-square)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### Auvrez
-**[Public repo](https://github.com/askarthemasss/auvrez)**
-
-Agent-first integration harness and persistent-agent pilot with scoped MCP capabilities, reviewed approvals, durable execution receipts and independent readback. TypeScript, Node.js, Mastra, MCP and SQLite. Local pilot; no hosted service or commercial differentiation claim.
-
-![Local pilot](https://img.shields.io/badge/LOCAL-PILOT-f59e0b?style=flat-square)
-![MCP](https://img.shields.io/badge/MCP-6366F1?style=flat-square)
-![MIT](https://img.shields.io/badge/MIT-gray?style=flat-square)
-
-</td>
-<td width="50%" valign="top">
-
-### Proof-of-Fit
-**[Public repo](https://github.com/askarthemasss/proof-of-fit)**
-
-Local integration acceptance evidence workbench with archived Gitea receipts, version-aware drift replay, tenant-scoped assessments, cited lexical and optional local hybrid retrieval, approval-gated scripted MCP notes, measured execution metrics and durable indexing jobs. Angular, FastAPI and PostgreSQL. Historical evidence only; no hosted service, generated answers or live AI evaluator.
-
-![Local pilot](https://img.shields.io/badge/LOCAL-PILOT-f59e0b?style=flat-square)
-![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![MIT](https://img.shields.io/badge/MIT-gray?style=flat-square)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### LTReee
-**[ltreee.app](https://ltreee.app)**
-
-Link-in-bio profiles and a Developer’s Arena for project showcases, demos, repositories, embeddable widgets and analytics. The existing Lovable-hosted site is live; the newer repository migrations and compatible hosted release remain deferred.
-
-![Live](https://img.shields.io/badge/%E2%97%8F%20LIVE-22c55e?style=flat-square)
-![Lovable](https://img.shields.io/badge/Lovable-hosted-6366F1?style=flat-square)
-
-</td>
-<td width="50%" valign="top">
-
-### More
-**[askar-codes.pages.dev](https://askar-codes.pages.dev)** (primary) · legacy: [askar-codes.vercel.app](https://askar-codes.vercel.app) (temporary redirect active)
-
-Full portfolio — experience, skills, awards and everything I'm building in public.
-
-![Portfolio](https://img.shields.io/badge/Portfolio-6366F1?style=flat-square)
-
-</td>
-</tr>
-</table>
-
----
+[More project context and experience →](https://askar-codes.pages.dev/#projects)
 
 ## Engineering experience
 
