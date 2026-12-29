@@ -1,71 +1,44 @@
-<div align="center">
+<h1 align="center">Mohamed Askar</h1>
+<p align="center"><strong>AI Engineer · Applied AI &amp; Product Engineering</strong></p>
 
-```text
-┌──────────────────────────────────────────────────────────────┐
-│  DEPLOYMENT BRIEF                                            │
-│  operator     Mohamed Askar                                  │
-│  role         Senior Frontend · AI Engineer · Forward Deployed │
-│  theater      Chennai · remote · customer systems            │
-│  status       shipping products · building in public         │
-└──────────────────────────────────────────────────────────────┘
-```
+<p align="center">
+  <a href="https://askar-codes.pages.dev/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-6366F1?style=for-the-badge&logo=googlechrome&logoColor=white"></a>
+  <a href="https://www.linkedin.com/in/mohamed-askar-a-9370a1b2/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
+  <a href="https://x.com/askarthemass"><img alt="X" src="https://img.shields.io/badge/X-111827?style=for-the-badge&logo=x&logoColor=white"></a>
+  <a href="https://www.youtube.com/@askarcodes"><img alt="YouTube" src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white"></a>
+</p>
 
-**Senior Frontend Developer · AI Engineer · Forward Deployed — 4.5+ years of professional experience (excluding internship), shipping enterprise frontends and building AI-powered products.**
+I bring **5+ years of software engineering experience, beginning in 2021**, to applied AI. My background is building enterprise applications and integrating APIs; my current hands-on work spans multimodal AI, retrieval, tool-using agents and full-stack product development. I build with a focus on tested behavior, usable interfaces and evidence of what actually works.
 
-[![X](https://img.shields.io/badge/%F0%9D%95%8F%20%40askarthemass-0f0f0f?style=for-the-badge&logo=x&logoColor=white)](https://x.com/askarthemass)
-[![YouTube](https://img.shields.io/badge/%E2%96%B6%20%40askarcodes-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@askarcodes)
-[![Portfolio](https://img.shields.io/badge/Portfolio-6366F1?style=for-the-badge)](https://askar-codes.pages.dev)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mohamed-askar-a-9370a1b2/)
-[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/askarthemasss/)
+Based in Chennai, India. Interested in AI Engineering and Forward-Deployed Engineering roles that connect technical solutions with real customer needs.
 
-![](https://komarev.com/ghpvc/?username=askarthemasss&style=for-the-badge&color=6366F1&label=PROFILE+VIEWS)
+## What I build
 
-</div>
+| Focus | Practical work |
+| :--- | :--- |
+| **Applied AI** | Integrate language and multimodal models, structured outputs, prompt and context design, voice and video workflows. |
+| **Data & retrieval** | Ingestion, embeddings, lexical and hybrid search, reranking, citations, scoped access and persistent storage. |
+| **Agents & integrations** | Model Context Protocol (MCP), typed capabilities, human approvals, durable tasks, tool execution and recovery. |
+| **Product engineering** | Responsive interfaces, REST APIs, authentication, relational data and customer-facing workflows. |
+| **Reliability** | Regression tests, retrieval/evaluation metrics, guardrails, reproducible builds, CI/CD and deployment verification. |
 
----
+<p>
+  <img alt="OpenAI" src="https://img.shields.io/badge/OpenAI-111827?style=flat-square&logo=openai&logoColor=white">
+  <img alt="Angular" src="https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white">
+  <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white">
+  <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white">
+  <img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white">
+  <img alt="Node.js" src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white">
+  <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white">
+  <img alt="Swift" src="https://img.shields.io/badge/Swift-F05138?style=flat-square&logo=swift&logoColor=white">
+  <img alt="React" src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black">
+  <img alt="Docker" src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white">
+  <img alt="GitHub Actions" src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white">
+  <img alt="Cloudflare" src="https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white">
+  <img alt="Vercel" src="https://img.shields.io/badge/Vercel-111827?style=flat-square&logo=vercel&logoColor=white">
+</p>
 
-## Skills map
-
-```text
-                    ┌─────────────┐
-                    │   GenAI /   │
-                    │  Agents     │
-                    └──────┬──────┘
-                           │
-         ┌─────────────────┼─────────────────┐
-         │                 │                 │
-   ┌─────▼─────┐     ┌─────▼─────┐     ┌─────▼─────┐
-   │ Frontend  │     │  Backend  │     │   Data    │
-   │ Angular   │     │ FastAPI   │     │ SQL / RAG │
-   │ TypeScript│     │ .NET      │     │ Pipelines │
-   └───────────┘     └───────────┘     └───────────┘
-```
-
-| Layer | What I use day to day |
-|-------|------------------------|
-| **Frontend** | Angular 20+, TypeScript, RxJS, NgRx, Signals, Angular Material, Tailwind, Jest |
-| **GenAI** | Prompt & context engineering, RAG, vector search, agents, MCP, evals, workflows |
-| **Backend & data** | Python, FastAPI, REST APIs, SQL, C# / .NET Core (learning) |
-| **AI-assisted** | GitHub Copilot, Claude Code, Cursor, Figma MCP |
-| **Ship** | Vercel, Docker, GitHub Actions, Azure DevOps, Jenkins, CI/CD |
-
-<div align="center">
-
-![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
-![Claude](https://img.shields.io/badge/Claude-D97706?style=for-the-badge&logo=anthropic&logoColor=white)
-![MCP](https://img.shields.io/badge/MCP-6366F1?style=for-the-badge&logo=probot&logoColor=white)
-![Copilot](https://img.shields.io/badge/Copilot-000000?style=for-the-badge&logo=githubcopilot&logoColor=white)
-![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
-
-</div>
-
----
+**Also working with:** Angular Signals and Signal Forms, RxJS, NgRx, SQLite, Firebase, MCP SDKs, Jest, Chromium tests and Azure DevOps.
 
 ## Projects
 
@@ -201,35 +174,22 @@ Full portfolio — experience, skills, awards and everything I'm building in pub
 
 ---
 
-## GenAI focus
+## Engineering experience
 
-Working across the full AI application layer — not demos, production-minded systems:
+**Software Analyst · Enterprise hospitality software**  
+Apr 2023 – present. Work on enterprise property management, guest profiles and operational workflows, including migration from AngularJS 1.x to Angular 16 and subsequent Angular 20 development. Focus on component architecture, state management, API integration, performance, testing and releases.  
+Recognition: Super Squad Award · Team Player Award.
 
-| Area | Focus |
-|------|--------|
-| **Prompt & context engineering** | Schema-constrained outputs, versioned prompts, regression sets |
-| **RAG** | Chunking, hybrid search, citations, recall@k |
-| **Agents & tools** | Tool schemas, bounded loops, MCP servers |
-| **Evals & observability** | Golden sets, LLM judges, traces, cost & latency |
-| **Integrations** | APIs, webhooks, auth, customer-side deployment |
+**Zappyworks · Intern to Member Technical Staff**  
+Sep 2021 – Apr 2023. Delivered Zoho business applications, JavaScript widgets, REST API integrations, purchase-order tracking and CRM workflows.
 
-Content on **[X @askarthemass](https://x.com/askarthemass)** and **[YouTube @askarcodes](https://www.youtube.com/@askarcodes)** — GenAI systems, prompt engineering, Angular deep-dives, and the path into Forward Deployed Engineering.
+[![GitHub Copilot credential](https://img.shields.io/badge/Microsoft_Pro_Badge-GitHub_Copilot-0078D4?style=flat-square&logo=githubcopilot&logoColor=white)](https://www.credly.com/badges/b92b3514-aa52-4cfd-b99c-b06111af2147/linked_in?t=tnzcxl)
 
----
+## Writing & learning in public
 
-## Experience
-
-**Enterprise hospitality software company** — Software Analyst · Apr 2023 – Present  
-Enterprise hospitality frontends · Angular 20+ · AngularJS → modern Angular platform rewrite · multi-property systems  
-Awards: **Super Squad** · **Team Player**
-
-**Zappyworks** — Intern → Member Technical Staff · Sept 2021 – Apr 2023  
-Zoho ecosystem apps · REST pipelines · procurement & ledger sync
-
-**Microsoft Pro Badge: GitHub Copilot — Proficient**  
-[View on Credly](https://www.credly.com/badges/b92b3514-aa52-4cfd-b99c-b06111af2147/linked_in?t=tnzcxl)
-
----
+- [Article archive](https://askar-codes.pages.dev/writing/) — applied AI, software engineering and architecture.
+- [AI lessons on X](https://x.com/askarthemass/status/2114937635479142589) · [FDE roadmap thread](https://x.com/askarthemass/status/2112794019365261591)
+- [YouTube playlists](https://www.youtube.com/@askarcodes/playlists) · [LeetCode profile](https://leetcode.com/u/askarthemasss/)
 
 ## Stats
 
