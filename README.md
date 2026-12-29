@@ -40,66 +40,35 @@ Based in Chennai, India. Interested in AI Engineering and Forward-Deployed Engin
 
 **Also working with:** Angular Signals and Signal Forms, RxJS, NgRx, SQLite, Firebase, MCP SDKs, Jest, Chromium tests and Azure DevOps.
 
-## Selected products & open-source projects
+## Projects
 
-### Live tools
+**Live web tools**  
+<a href="https://devtoolbox-hub.pages.dev/"><img alt="AIToolbox" src="https://img.shields.io/badge/AIToolbox-4F46E5?style=flat-square&amp;logo=github&amp;logoColor=white"></a>
+<a href="https://velqora-docs.pages.dev/"><img alt="Velqora UI" src="https://img.shields.io/badge/Velqora%20UI-7C3AED?style=flat-square&amp;logo=angular&amp;logoColor=white"></a>
+<a href="https://sigil-cvt.pages.dev/"><img alt="Sigil" src="https://img.shields.io/badge/Sigil-0F766E?style=flat-square&amp;logo=github&amp;logoColor=white"></a>
+<a href="https://askar-codes.pages.dev/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-6366F1?style=flat-square&amp;logo=googlechrome&amp;logoColor=white"></a>
+<a href="https://rolementor.lovable.app/"><img alt="RoleMentor AI" src="https://img.shields.io/badge/RoleMentor%20AI-2563EB?style=flat-square&amp;logo=googlechrome&amp;logoColor=white"></a>
+<a href="https://ltreee.app/"><img alt="LTReee" src="https://img.shields.io/badge/LTReee-0D9488?style=flat-square&amp;logo=googlechrome&amp;logoColor=white"></a>
 
-| Project | What it does | Source & access |
-| :--- | :--- | :--- |
-| **AIToolbox** | Local-first developer utilities and AI agent tooling: 129 browser tools, 37 deterministic local MCP operations and four opt-in social operations. The static browser app and local MCP runtime are separate. | [Website](https://devtoolbox-hub.pages.dev/) · [Agent Hub](https://devtoolbox-hub.pages.dev/agents) · [Source](https://github.com/askarthemasss/devtoolbox) |
-| **Velqora UI** | Angular component library and interactive docs: 36 standalone controls, 153 examples, Signals, Signal Forms and ControlValueAccessor support. Source and docs include the tested 0.3.2 candidate; npm publishes releases separately. | [Component studio](https://velqora-docs.pages.dev/) · [Guides](https://velqora-docs.pages.dev/components/) · [Source](https://github.com/askarthemasss/velqora-ui) · [npm](https://www.npmjs.com/package/velqora-ui) |
-| **Sigil** | Open-source GitHub profile-card studio with 13 visualizations and a browser-based public-data explorer. The GitHub Action supports static SVG export; the optional hosted render Worker is not deployed. | [Studio](https://sigil-cvt.pages.dev/) · [API Explorer](https://sigil-cvt.pages.dev/explorer) · [Source](https://github.com/askarthemasss/sigil) |
-| **Portfolio** | Angular static-prerendered portfolio with selected projects, technical writing, accessible and responsive layouts, and independent hosting. | [Cloudflare](https://askar-codes.pages.dev/) · [Vercel](https://askar-codes.vercel.app/) · [Source](https://github.com/askarthemasss/askar-portfolio) |
+**Local AI systems & libraries**  
+<a href="https://github.com/askarthemasss/proof-of-fit"><img alt="Proof-of-Fit" src="https://img.shields.io/badge/Proof-of-Fit-334155?style=flat-square&amp;logo=github&amp;logoColor=white"></a>
+<a href="https://github.com/askarthemasss/lumina"><img alt="Lumina" src="https://img.shields.io/badge/Lumina-334155?style=flat-square&amp;logo=swift&amp;logoColor=white"></a>
+<a href="https://github.com/askarthemasss/auvrez"><img alt="Auvrez + Pilot" src="https://img.shields.io/badge/Auvrez%20%2B%20Pilot-334155?style=flat-square&amp;logo=github&amp;logoColor=white"></a>
 
-<p>
-  <a href="https://github.com/askarthemasss/devtoolbox/actions/workflows/ci.yml"><img alt="AIToolbox CI" src="https://github.com/askarthemasss/devtoolbox/actions/workflows/ci.yml/badge.svg?branch=main"></a>
-  <a href="https://github.com/askarthemasss/velqora-ui/actions/workflows/ci.yml"><img alt="Velqora CI" src="https://github.com/askarthemasss/velqora-ui/actions/workflows/ci.yml/badge.svg?branch=main"></a>
-  <a href="https://www.npmjs.com/package/velqora-ui"><img alt="Velqora published npm version" src="https://img.shields.io/npm/v/velqora-ui?logo=npm&amp;label=Velqora%20UI"></a>
-  <a href="https://github.com/askarthemasss/askar-portfolio/actions/workflows/ci.yml"><img alt="Portfolio CI" src="https://github.com/askarthemasss/askar-portfolio/actions/workflows/ci.yml/badge.svg?branch=main"></a>
-</p>
-
-### Local AI systems
-
-| Project | Implemented capabilities | Access |
-| :--- | :--- | :--- |
-| **Proof-of-Fit** | Integration acceptance evidence workbench: archived release receipts, local hybrid retrieval and reranking, citations, tenant-scoped storage, approval-gated scripted MCP tools, durable jobs and execution metrics. Angular, FastAPI and PostgreSQL. | [Public source](https://github.com/askarthemasss/proof-of-fit) · Local only |
-| **Lumina** | Native macOS knowledge search and RAG over local files, with on-device retrieval, cited answers and optional local models. Swift. | [Public source](https://github.com/askarthemasss/lumina) · Local app |
-| **Auvrez + Persistent Agent Pilot** | Configurable local agent harness: MCP capabilities, persistent responsibilities, explicit approvals, typed receipts, independent readback and failure recovery. TypeScript, Mastra and SQLite. | [Public source](https://github.com/askarthemasss/auvrez) · Local pilot |
-
-Proof-of-Fit and Auvrez are reproducible local projects, not hosted AI services. Proof-of-Fit does not provide a live generative evaluator.
-
-### Other publicly documented work
-
-| Project | Scope |
-| :--- | :--- |
-| **Lector** | Private preview of a documentation-grounded AI voice tutor using MCP-backed learning workflows and saved progress. |
-| **Ozzlo** | Private preview of an AI video creation studio with multimodal generation workflows, project management and editing. |
-| **RoleMentor AI** | Role-specific interview preparation guides and practice; [existing public release](https://rolementor.lovable.app/). Latest repository changes are not verified in production. |
-| **LTReee** | Link-in-bio and developer showcase platform; [existing public release](https://ltreee.app/) · [Source](https://github.com/askarthemasss/ltreee). Newer migrations and compatible hosted rollout remain deferred. |
-
-[More project context and experience →](https://askar-codes.pages.dev/#projects)
+**Private previews:** Lector · Ozzlo  
+[Explore projects, architecture and other work →](https://askar-codes.pages.dev/#projects) · [Velqora npm package](https://www.npmjs.com/package/velqora-ui)
 
 ## Open source
 
-I contribute upstream with reproducible bug reports, narrowly scoped fixes, regression tests and documentation. I value real impact and a reviewable history over contribution counts.
+Verified merged upstream contributions:
 
-**Selected merged contributions** — each link points to a merged upstream PR authored by me.
+<p><a href="https://github.com/angular/angular/pull/72729"><img src="https://raw.githubusercontent.com/askarthemasss/askar-portfolio/fc4ad92c8ab5c39a36a05ee523ab2783f82c6aba/public/oss-icons/angular.png" width="19" height="19" alt=""> Angular</a> &nbsp;·&nbsp; <a href="https://neomjs.com/badges/askarthemasss-59427434/"><img src="https://raw.githubusercontent.com/askarthemasss/askar-portfolio/fc4ad92c8ab5c39a36a05ee523ab2783f82c6aba/public/oss-icons/neo.png" width="19" height="19" alt=""> Neo.mjs</a> &nbsp;·&nbsp; <a href="https://github.com/BeyteFlow/errlens/pull/105"><img src="https://raw.githubusercontent.com/askarthemasss/askar-portfolio/fc4ad92c8ab5c39a36a05ee523ab2783f82c6aba/public/oss-icons/errlens.png" width="19" height="19" alt=""> ErrLens</a> &nbsp;·&nbsp; <a href="https://github.com/betterlib/typescript-bridge/pull/163"><img src="https://raw.githubusercontent.com/askarthemasss/askar-portfolio/fc4ad92c8ab5c39a36a05ee523ab2783f82c6aba/public/oss-icons/typescript-bridge.png" width="19" height="19" alt=""> TypeScript Bridge</a> &nbsp;·&nbsp; <a href="https://github.com/Stoobly/stoobly-agent/pull/1079"><img src="https://raw.githubusercontent.com/askarthemasss/askar-portfolio/fc4ad92c8ab5c39a36a05ee523ab2783f82c6aba/public/oss-icons/stoobly.png" width="19" height="19" alt=""> Stoobly Agent</a> &nbsp;·&nbsp; <a href="https://github.com/modelpath-dev/Distill/pull/141"><img src="https://github.githubassets.com/favicons/favicon.svg" width="19" height="19" alt=""> Distill</a> &nbsp;·&nbsp; <a href="https://github.com/Marto69123/devstarter-check/pull/8"><img src="https://github.githubassets.com/favicons/favicon.svg" width="19" height="19" alt=""> DevStarter Check</a> &nbsp;·&nbsp; <a href="https://github.com/fukubie/StockLlama/pull/411"><img src="https://github.githubassets.com/favicons/favicon.svg" width="19" height="19" alt=""> StockLlama</a> &nbsp;·&nbsp; <a href="https://github.com/danielmadii/tailwind-rtl-lint/pull/22"><img src="https://github.githubassets.com/favicons/favicon.svg" width="19" height="19" alt=""> Tailwind RTL Lint</a> &nbsp;·&nbsp; <a href="https://github.com/jeeem/chunk-reload/pull/246"><img src="https://github.githubassets.com/favicons/favicon.svg" width="19" height="19" alt=""> Chunk Reload</a> &nbsp;·&nbsp; <a href="https://github.com/ultradevx/oopsdex/pull/1289"><img src="https://raw.githubusercontent.com/askarthemasss/askar-portfolio/fc4ad92c8ab5c39a36a05ee523ab2783f82c6aba/public/oss-icons/oopsdex.png" width="19" height="19" alt=""> Oopsdex</a></p>
 
-| Project | Contribution |
-| :--- | :--- |
-| <img alt="" src="https://raw.githubusercontent.com/askarthemasss/askar-portfolio/fc4ad92c8ab5c39a36a05ee523ab2783f82c6aba/public/oss-icons/angular.png" width="18"> **Angular** | [Runnable signal input and output binding test example](https://github.com/angular/angular/pull/72729) |
-| <img alt="" src="https://raw.githubusercontent.com/askarthemasss/askar-portfolio/fc4ad92c8ab5c39a36a05ee523ab2783f82c6aba/public/oss-icons/neo.png" width="18"> **Neo.mjs** | [Fixed missing country-specific input pattern fallback](https://github.com/neomjs/neo/pull/25424) |
-| <img alt="" src="https://raw.githubusercontent.com/askarthemasss/askar-portfolio/fc4ad92c8ab5c39a36a05ee523ab2783f82c6aba/public/oss-icons/errlens.png" width="18"> **ErrLens** | [Preserved UTF-8 stack paths split across stderr chunks](https://github.com/BeyteFlow/errlens/pull/105) |
-| <img alt="" src="https://raw.githubusercontent.com/askarthemasss/askar-portfolio/fc4ad92c8ab5c39a36a05ee523ab2783f82c6aba/public/oss-icons/typescript-bridge.png" width="18"> **TypeScript Bridge** | [Exported capability features for consumers](https://github.com/betterlib/typescript-bridge/pull/163) |
-| <img alt="" src="https://raw.githubusercontent.com/askarthemasss/askar-portfolio/fc4ad92c8ab5c39a36a05ee523ab2783f82c6aba/public/oss-icons/stoobly.png" width="18"> **Stoobly Agent** | [Regression test for retrying comment-only settings files](https://github.com/Stoobly/stoobly-agent/pull/1079) |
-| **Distill** | [Rejected an empty model argument before download or save](https://github.com/modelpath-dev/Distill/pull/141) |
-| **DevStarter Check** | [Published JSON Schema for configuration](https://github.com/Marto69123/devstarter-check/pull/8) |
-| **StockLlama** | [Applied saved light theme before first paint](https://github.com/fukubie/StockLlama/pull/411) |
-| **Tailwind RTL Lint** | [Detected Angular single-class bindings](https://github.com/danielmadii/tailwind-rtl-lint/pull/22) |
-| **Chunk Reload** | [Added an Angular integration guide](https://github.com/jeeem/chunk-reload/pull/246) |
-| <img alt="" src="https://raw.githubusercontent.com/askarthemasss/askar-portfolio/fc4ad92c8ab5c39a36a05ee523ab2783f82c6aba/public/oss-icons/oopsdex.png" width="18"> **Oopsdex** | [Documented Angular NG0203 injection-context error](https://github.com/ultradevx/oopsdex/pull/1289) |
+Other selected upstream fixes and reports:
 
-[![Neo.mjs contributor](https://img.shields.io/badge/Neo.mjs-Contributor-2684FF?style=flat-square)](https://neomjs.com/badges/askarthemasss-59427434/) · [All merged external PRs](https://github.com/search?q=is%3Apr+is%3Amerged+author%3Aaskarthemasss+-user%3Aaskarthemasss&type=pullrequests) · [GitHub contribution activity](https://github.com/askarthemasss#contribution-activity)
+<p><a href="https://github.com/NG-ZORRO/ng-zorro-antd/pull/10122"><img src="https://raw.githubusercontent.com/askarthemasss/askar-portfolio/fc4ad92c8ab5c39a36a05ee523ab2783f82c6aba/public/oss-icons/ng-zorro.png" width="19" height="19" alt=""> NG-ZORRO</a> &nbsp;·&nbsp; <a href="https://github.com/spartan-ng/spartan/pull/2002"><img src="https://raw.githubusercontent.com/askarthemasss/askar-portfolio/fc4ad92c8ab5c39a36a05ee523ab2783f82c6aba/public/oss-icons/spartan.png" width="19" height="19" alt=""> Spartan</a> &nbsp;·&nbsp; <a href="https://github.com/taiga-family/taiga-ui/pull/15701"><img src="https://raw.githubusercontent.com/askarthemasss/askar-portfolio/fc4ad92c8ab5c39a36a05ee523ab2783f82c6aba/public/oss-icons/taiga-ui.png" width="19" height="19" alt=""> Taiga UI</a> &nbsp;·&nbsp; <a href="https://github.com/markedjs/marked/issues/4579"><img src="https://raw.githubusercontent.com/askarthemasss/askar-portfolio/fc4ad92c8ab5c39a36a05ee523ab2783f82c6aba/public/oss-icons/marked.png" width="19" height="19" alt=""> Marked</a></p>
+
+[All external merged PRs](https://github.com/search?q=is%3Apr+is%3Amerged+author%3Aaskarthemasss+-user%3Aaskarthemasss&type=pullrequests) · [GitHub activity](https://github.com/askarthemasss#contribution-activity)
 
 ## Engineering experience
 
