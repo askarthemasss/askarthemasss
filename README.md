@@ -8,7 +8,7 @@
   <a href="https://www.youtube.com/@askarcodes"><img alt="YouTube" src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&amp;logo=youtube&amp;logoColor=white"></a>
 </p>
 
-**5+ years in software engineering (since 2021).** I build applied AI tools, retrieval systems, multimodal workflows and agent integrations on top of a foundation in enterprise full-stack product engineering. Based in Chennai, India; interested in AI Engineering and Forward-Deployed Engineering.
+**5+ years in software engineering (since 2021).** I build applied AI tools, retrieval systems, multimodal workflows and agent integrations on top of a foundation in enterprise frontend engineering and API integration. Based in Chennai, India; interested in AI Engineering and Forward-Deployed Engineering.
 
 ## Engineering toolkit
 
@@ -65,7 +65,7 @@
 <a href="https://ltreee.app/"><img alt="LTReee" src="https://img.shields.io/badge/LTReee-0D9488?style=flat-square&amp;logo=googlechrome&amp;logoColor=white"></a>
 
 **Local AI systems & libraries**  
-<a href="https://github.com/askarthemasss/proof-of-fit"><img alt="Proof-of-Fit" src="https://img.shields.io/badge/Proof-of-Fit-334155?style=flat-square&amp;logo=github&amp;logoColor=white"></a>
+<a href="https://github.com/askarthemasss/proof-of-fit"><img alt="Proof-of-Fit" src="https://img.shields.io/badge/Proof--of--Fit-334155?style=flat-square&amp;logo=github&amp;logoColor=white"></a>
 <a href="https://github.com/askarthemasss/lumina"><img alt="Lumina" src="https://img.shields.io/badge/Lumina-334155?style=flat-square&amp;logo=swift&amp;logoColor=white"></a>
 <a href="https://github.com/askarthemasss/auvrez"><img alt="Auvrez + Pilot" src="https://img.shields.io/badge/Auvrez%20%2B%20Pilot-334155?style=flat-square&amp;logo=github&amp;logoColor=white"></a>
 
