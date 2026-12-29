@@ -8,37 +8,51 @@
   <a href="https://www.youtube.com/@askarcodes"><img alt="YouTube" src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&amp;logo=youtube&amp;logoColor=white"></a>
 </p>
 
-I bring **5+ years of software engineering experience, beginning in 2021**, to applied AI. My background is building enterprise applications and integrating APIs; my current hands-on work spans multimodal AI, retrieval, tool-using agents and full-stack product development. I build with a focus on tested behavior, usable interfaces and evidence of what actually works.
+**5+ years in software engineering (since 2021).** I build applied AI tools, retrieval systems, multimodal workflows and agent integrations on top of a foundation in enterprise full-stack product engineering. Based in Chennai, India; interested in AI Engineering and Forward-Deployed Engineering.
 
-Based in Chennai, India. Interested in AI Engineering and Forward-Deployed Engineering roles that connect technical solutions with real customer needs.
+## Engineering toolkit
 
-## What I build
+**AI &amp; models**  
+<img alt="OpenAI" src="https://img.shields.io/badge/OpenAI-0F766E?style=flat-square&amp;logo=openai&amp;logoColor=white">
+<img alt="Gemini" src="https://img.shields.io/badge/Gemini-4285F4?style=flat-square&amp;logo=googlegemini&amp;logoColor=white">
+<img alt="RAG" src="https://img.shields.io/badge/RAG-334155?style=flat-square">
+<img alt="Embeddings" src="https://img.shields.io/badge/Embeddings-334155?style=flat-square">
+<img alt="Hybrid Search" src="https://img.shields.io/badge/Hybrid%20Search-334155?style=flat-square">
+<img alt="Multimodal AI" src="https://img.shields.io/badge/Multimodal%20AI-334155?style=flat-square">
 
-| Focus | Practical work |
-| :--- | :--- |
-| **Applied AI** | Integrate language and multimodal models, structured outputs, prompt and context design, voice and video workflows. |
-| **Data & retrieval** | Ingestion, embeddings, lexical and hybrid search, reranking, citations, scoped access and persistent storage. |
-| **Agents & integrations** | Model Context Protocol (MCP), typed capabilities, human approvals, durable tasks, tool execution and recovery. |
-| **Product engineering** | Responsive interfaces, REST APIs, authentication, relational data and customer-facing workflows. |
-| **Reliability** | Regression tests, retrieval/evaluation metrics, guardrails, reproducible builds, CI/CD and deployment verification. |
+**Agents &amp; reliability**  
+<img alt="MCP" src="https://img.shields.io/badge/MCP-334155?style=flat-square&amp;logo=modelcontextprotocol&amp;logoColor=white">
+<img alt="Mastra" src="https://img.shields.io/badge/Mastra-334155?style=flat-square">
+<img alt="Tool Calling" src="https://img.shields.io/badge/Tool%20Calling-334155?style=flat-square">
+<img alt="Structured Outputs" src="https://img.shields.io/badge/Structured%20Outputs-334155?style=flat-square">
+<img alt="Human Approvals" src="https://img.shields.io/badge/Human%20Approvals-334155?style=flat-square">
+<img alt="Evals &amp; Guardrails" src="https://img.shields.io/badge/Evals%20%26amp%3B%20Guardrails-334155?style=flat-square">
 
-<p>
-  <img alt="OpenAI" src="https://img.shields.io/badge/OpenAI-111827?style=flat-square&amp;logo=openai&amp;logoColor=white">
-  <img alt="Angular" src="https://img.shields.io/badge/Angular-DD0031?style=flat-square&amp;logo=angular&amp;logoColor=white">
-  <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&amp;logo=typescript&amp;logoColor=white">
-  <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat-square&amp;logo=python&amp;logoColor=white">
-  <img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&amp;logo=fastapi&amp;logoColor=white">
-  <img alt="Node.js" src="https://img.shields.io/badge/Node.js-339933?style=flat-square&amp;logo=nodedotjs&amp;logoColor=white">
-  <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&amp;logo=postgresql&amp;logoColor=white">
-  <img alt="Swift" src="https://img.shields.io/badge/Swift-F05138?style=flat-square&amp;logo=swift&amp;logoColor=white">
-  <img alt="React" src="https://img.shields.io/badge/React-61DAFB?style=flat-square&amp;logo=react&amp;logoColor=black">
-  <img alt="Docker" src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&amp;logo=docker&amp;logoColor=white">
-  <img alt="GitHub Actions" src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&amp;logo=githubactions&amp;logoColor=white">
-  <img alt="Cloudflare" src="https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&amp;logo=cloudflare&amp;logoColor=white">
-  <img alt="Vercel" src="https://img.shields.io/badge/Vercel-111827?style=flat-square&amp;logo=vercel&amp;logoColor=white">
-</p>
+**Languages &amp; UI**  
+<img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&amp;logo=typescript&amp;logoColor=white">
+<img alt="Angular" src="https://img.shields.io/badge/Angular-DD0031?style=flat-square&amp;logo=angular&amp;logoColor=white">
+<img alt="RxJS" src="https://img.shields.io/badge/RxJS-B7178C?style=flat-square&amp;logo=reactivex&amp;logoColor=white">
+<img alt="NgRx" src="https://img.shields.io/badge/NgRx-BA2BD2?style=flat-square&amp;logo=ngrx&amp;logoColor=white">
+<img alt="React" src="https://img.shields.io/badge/React-087EA4?style=flat-square&amp;logo=react&amp;logoColor=white">
+<img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat-square&amp;logo=python&amp;logoColor=white">
+<img alt="Swift" src="https://img.shields.io/badge/Swift-F05138?style=flat-square&amp;logo=swift&amp;logoColor=white">
+<img alt="Tailwind CSS" src="https://img.shields.io/badge/Tailwind%20CSS-0891B2?style=flat-square&amp;logo=tailwindcss&amp;logoColor=white">
 
-**Also working with:** Angular Signals and Signal Forms, RxJS, NgRx, SQLite, Firebase, MCP SDKs, Jest, Chromium tests and Azure DevOps.
+**Backend &amp; data**  
+<img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&amp;logo=fastapi&amp;logoColor=white">
+<img alt="Node.js" src="https://img.shields.io/badge/Node.js-339933?style=flat-square&amp;logo=nodedotjs&amp;logoColor=white">
+<img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&amp;logo=postgresql&amp;logoColor=white">
+<img alt="SQLite" src="https://img.shields.io/badge/SQLite-0F80CC?style=flat-square&amp;logo=sqlite&amp;logoColor=white">
+<img alt="REST APIs" src="https://img.shields.io/badge/REST%20APIs-334155?style=flat-square">
+
+**Delivery &amp; quality**  
+<img alt="Docker" src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&amp;logo=docker&amp;logoColor=white">
+<img alt="GitHub Actions" src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&amp;logo=githubactions&amp;logoColor=white">
+<img alt="Cloudflare" src="https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&amp;logo=cloudflare&amp;logoColor=white">
+<img alt="Vercel" src="https://img.shields.io/badge/Vercel-111827?style=flat-square&amp;logo=vercel&amp;logoColor=white">
+<img alt="Jest" src="https://img.shields.io/badge/Jest-C21325?style=flat-square&amp;logo=jest&amp;logoColor=white">
+<img alt="Playwright" src="https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&amp;logo=playwright&amp;logoColor=white">
+
 
 ## Projects
 
