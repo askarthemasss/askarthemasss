@@ -128,7 +128,7 @@ Sep 2021 – Apr 2023. Delivered Zoho business applications, JavaScript widgets,
   <a href="https://github.com/askarthemasss"><img alt="GitHub trophies" src="https://gitshine.com/trophy?username=askarthemasss&amp;theme=tokyonight&amp;no-frame=true&amp;column=7" width="100%"></a>
 </p>
 
-<sub>Contribution heatmap and rhythm cards rendered with my own <a href="https://sigil-profile.vercel.app/">Sigil</a> — thirteen dark profile cards for any GitHub username — and refreshed daily by the Sigil GitHub Action in this repo. Other widgets are dark-themed public-data cards and may be cached; language mix is not a proficiency rating.</sub>
+<sub>Contribution heatmap and rhythm cards rendered with my own <a href="https://sigil-profile.vercel.app/">Sigil</a> — thirteen dark profile cards for any GitHub username. Other widgets are dark-themed public-data cards and may be cached; language mix is not a proficiency rating.</sub>
 
 ---
 
