@@ -26,7 +26,7 @@
 <img alt="Tool Calling" src="https://img.shields.io/badge/Tool%20Calling-334155?style=flat-square">
 <img alt="Structured Outputs" src="https://img.shields.io/badge/Structured%20Outputs-334155?style=flat-square">
 <img alt="Human Approvals" src="https://img.shields.io/badge/Human%20Approvals-334155?style=flat-square">
-<img alt="Evals &amp; Guardrails" src="https://img.shields.io/badge/Evals%20%26amp%3B%20Guardrails-334155?style=flat-square">
+<img alt="Evals &amp; Guardrails" src="https://img.shields.io/badge/Evals%20%26%20Guardrails-334155?style=flat-square">
 
 **Languages &amp; UI**  
 <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&amp;logo=typescript&amp;logoColor=white">
@@ -104,20 +104,17 @@ Sep 2021 – Apr 2023. Delivered Zoho business applications, JavaScript widgets,
 ## GitHub activity
 
 <p align="center">
-  <a href="https://github.com/askarthemasss#contribution-activity">
-    <img alt="Recent public GitHub contribution activity" src="https://github-readme-activity-graph.vercel.app/graph?username=askarthemasss&amp;theme=github-compact&amp;hide_border=true" width="100%">
-  </a>
+  <a href="https://github.com/askarthemasss#contribution-activity"><img alt="Sigil contribution heatmap, 48 weeks through December 29 2026" src=".sigil/heatmap.svg" width="100%"></a>
 </p>
 <p align="center">
-  <a href="https://github.com/askarthemasss#contribution-activity">
-    <img alt="GitHub contribution streak" src="https://streak-stats.demolab.com?user=askarthemasss&amp;theme=github-dark-blue&amp;hide_border=true" height="165">
-  </a>
-  <a href="https://github.com/askarthemasss?tab=repositories">
-    <img alt="Repository language distribution" src="https://gitshine.com/api/top-langs/?username=askarthemasss&amp;layout=compact&amp;theme=radical&amp;hide_border=true&amp;bg_color=0D1117&amp;title_color=A78BFA&amp;text_color=E2E8F0" height="165">
-  </a>
+  <a href="https://github.com/askarthemasss#contribution-activity"><img alt="Sigil contribution rhythm by weekday, 2026 through December 29" src=".sigil/rhythm-dial.svg" width="48%"></a>
+  <a href="https://github.com/askarthemasss?tab=repositories"><img alt="Public repository language distribution" src="https://gitshine.com/api/top-langs/?username=askarthemasss&amp;layout=compact&amp;theme=radical&amp;hide_border=true&amp;bg_color=0D1117&amp;title_color=A78BFA&amp;text_color=E2E8F0" width="48%"></a>
+</p>
+<p align="center">
+  <a href="https://github.com/askarthemasss#contribution-activity"><img alt="Recent GitHub public contribution activity graph" src="https://github-readme-activity-graph.vercel.app/graph?username=askarthemasss&amp;theme=github-compact&amp;hide_border=true" width="100%"></a>
 </p>
 
-<sub>Public-data visualizations from free third-party widgets may be cached. Repository language distribution is not a proficiency rating. See the linked GitHub history for authoritative activity.</sub>
+<sub>Two static cards rendered with <a href="https://github.com/askarthemasss/sigil/tree/d17894f41e6f6dd68fe52e28dc0711c983298db2">Sigil</a> from the actual <a href="https://github.com/users/askarthemasss/contributions?from=2026-01-01&amp;to=2026-12-31">public GitHub calendar</a>, captured 29 Dec 2026 UTC. Cards are snapshots, not live counters. Other public widgets may be cached; language mix is not a proficiency rating. <a href="https://sigil-cvt.pages.dev/studio">Build your own Sigil card</a>.</sub>
 
 ---
 
