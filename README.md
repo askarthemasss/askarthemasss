@@ -1,142 +1,233 @@
-<h1 align="center">Mohamed Askar</h1>
-<p align="center"><strong>AI Engineer · Applied AI &amp; Product Engineering</strong></p>
+<div align="center">
 
-<p align="center">
-  <a href="https://askar-codes.pages.dev/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-6366F1?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white"></a>
-  <a href="https://www.linkedin.com/in/mohamed-askar-a-9370a1b2/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white"></a>
-  <a href="https://x.com/askarthemass"><img alt="X" src="https://img.shields.io/badge/X-111827?style=for-the-badge&amp;logo=x&amp;logoColor=white"></a>
-  <a href="https://www.youtube.com/@askarcodes"><img alt="YouTube" src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&amp;logo=youtube&amp;logoColor=white"></a>
-</p>
+<img src=".profile/sigil/banner.svg" alt="Mohamed Askar — Sigil banner" width="100%"/>
 
-**5+ years in software engineering (since 2021).** I build applied AI tools, retrieval systems, multimodal workflows and agent integrations on top of a foundation in enterprise frontend engineering and API integration. Based in Chennai, India; interested in AI Engineering and Forward-Deployed Engineering.
+# Mohamed Askar
 
-## AI agents & platforms
+### AI Engineer · Applied AI & Product Engineering
 
-**Personal AI agents**  
-<img alt="Muse" src=".profile/skills/muse.svg">
-<img alt="ChatGPT Dot" src=".profile/skills/chatgpt-dot.svg">
-<img alt="Grok Bot" src=".profile/skills/grok-bot.svg">
+**Building useful AI systems, end to end — from Chennai, in public.**
 
-**AI coding agents**  
-<img alt="Codex" src=".profile/skills/codex.svg">
-<img alt="Claude Code" src=".profile/skills/claude-code.svg">
-<img alt="Grok Build" src=".profile/skills/grok-build.svg">
-<img alt="GitHub Copilot" src=".profile/skills/github-copilot.svg">
-<img alt="Antigravity" src=".profile/skills/antigravity.svg">
+[![Portfolio](https://img.shields.io/badge/Portfolio-6366F1?style=for-the-badge&logo=googlechrome&logoColor=white)](https://askar-codes.pages.dev/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mohamed-askar-a-9370a1b2/)
+[![X](https://img.shields.io/badge/X-111827?style=for-the-badge&logo=x&logoColor=white)](https://x.com/askarthemass)
+[![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@askarcodes)
+[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/askarthemasss/)
 
-**AI build platforms**  
-<img alt="Google AI Studio" src=".profile/skills/google-ai-studio.svg">
-<img alt="Lovable" src=".profile/skills/lovable.svg">
-<img alt="Codex" src=".profile/skills/codex.svg">
-
-<sub>Agent engineering: RAG &amp; hybrid retrieval · MCP &amp; tool calling · agent orchestration · evals · guardrails &amp; approvals · structured outputs</sub>
-
-## Engineering toolkit
-
-**Languages &amp; UI**  
-<img alt="TypeScript" src=".profile/skills/typescript.svg">
-<img alt="JavaScript" src=".profile/skills/javascript.svg">
-<img alt="Angular" src=".profile/skills/angular.svg">
-<img alt="Signals &amp; RxJS" src=".profile/skills/signals-rxjs.svg">
-<img alt="NgRx" src=".profile/skills/ngrx.svg">
-<img alt="React" src=".profile/skills/react.svg">
-<img alt="Python" src=".profile/skills/python.svg">
-<img alt="Swift" src=".profile/skills/swift.svg">
-<img alt="Tailwind CSS" src=".profile/skills/tailwind-css.svg">
-
-**Backend &amp; data**  
-<img alt="FastAPI" src=".profile/skills/fastapi.svg">
-<img alt="Node.js" src=".profile/skills/node-js.svg">
-<img alt="REST APIs" src=".profile/skills/rest-apis.svg">
-<img alt="PostgreSQL" src=".profile/skills/postgresql.svg">
-<img alt="SQLite" src=".profile/skills/sqlite.svg">
-<img alt="Firebase" src=".profile/skills/firebase.svg">
-<img alt="Background jobs" src=".profile/skills/background-jobs.svg">
-
-**Delivery &amp; quality**  
-<img alt="Docker" src=".profile/skills/docker.svg">
-<img alt="GitHub Actions" src=".profile/skills/github-actions.svg">
-<img alt="Cloudflare" src=".profile/skills/cloudflare.svg">
-<img alt="Vercel" src=".profile/skills/vercel.svg">
-<img alt="Jest" src=".profile/skills/jest.svg">
-<img alt="Azure DevOps" src=".profile/skills/azure-devops.svg">
-
-## Projects
-
-**Live web tools**  
-<a href="https://devtoolbox-hub.pages.dev/"><img alt="AIToolbox" src="https://img.shields.io/badge/AIToolbox-4F46E5?style=flat-square&amp;logo=github&amp;logoColor=white"></a>
-<a href="https://velqora-docs.pages.dev/"><img alt="Velqora UI" src="https://img.shields.io/badge/Velqora%20UI-7C3AED?style=flat-square&amp;logo=angular&amp;logoColor=white"></a>
-<a href="https://sigil-profile.vercel.app/"><img alt="Sigil" src="https://img.shields.io/badge/Sigil-0F766E?style=flat-square&amp;logo=github&amp;logoColor=white"></a>
-<a href="https://askar-codes.pages.dev/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-6366F1?style=flat-square&amp;logo=googlechrome&amp;logoColor=white"></a>
-<a href="https://rolementor.lovable.app/"><img alt="RoleMentor AI" src="https://img.shields.io/badge/RoleMentor%20AI-2563EB?style=flat-square&amp;logo=googlechrome&amp;logoColor=white"></a>
-<a href="https://ltreee.app/"><img alt="LTReee" src="https://img.shields.io/badge/LTReee-0D9488?style=flat-square&amp;logo=googlechrome&amp;logoColor=white"></a>
-
-**Local AI systems & libraries**  
-<a href="https://github.com/askarthemasss/proof-of-fit"><img alt="Proof-of-Fit" src="https://img.shields.io/badge/Proof--of--Fit-334155?style=flat-square&amp;logo=github&amp;logoColor=white"></a>
-<a href="https://github.com/askarthemasss/lumina"><img alt="Lumina" src="https://img.shields.io/badge/Lumina-334155?style=flat-square&amp;logo=swift&amp;logoColor=white"></a>
-<a href="https://github.com/askarthemasss/auvrez"><img alt="Auvrez + Pilot" src="https://img.shields.io/badge/Auvrez%20%2B%20Pilot-334155?style=flat-square&amp;logo=github&amp;logoColor=white"></a>
-
-**Private previews:** Lector · Ozzlo  
-[Explore projects, architecture and other work →](https://askar-codes.pages.dev/#projects) · [Velqora npm package](https://www.npmjs.com/package/velqora-ui)
-
-## Open source
-
-Verified merged upstream contributions:
-
-<p><a href="https://github.com/angular/angular/pull/72729"><img src="https://raw.githubusercontent.com/askarthemasss/askar-portfolio/fc4ad92c8ab5c39a36a05ee523ab2783f82c6aba/public/oss-icons/angular.png" width="19" height="19" alt=""> Angular</a> &nbsp;·&nbsp; <a href="https://neomjs.com/badges/askarthemasss-59427434/"><img src="https://raw.githubusercontent.com/askarthemasss/askar-portfolio/fc4ad92c8ab5c39a36a05ee523ab2783f82c6aba/public/oss-icons/neo.png" width="19" height="19" alt=""> Neo.mjs</a> &nbsp;·&nbsp; <a href="https://github.com/BeyteFlow/errlens/pull/105"><img src="https://raw.githubusercontent.com/askarthemasss/askar-portfolio/fc4ad92c8ab5c39a36a05ee523ab2783f82c6aba/public/oss-icons/errlens.png" width="19" height="19" alt=""> ErrLens</a> &nbsp;·&nbsp; <a href="https://github.com/betterlib/typescript-bridge/pull/163"><img src="https://raw.githubusercontent.com/askarthemasss/askar-portfolio/fc4ad92c8ab5c39a36a05ee523ab2783f82c6aba/public/oss-icons/typescript-bridge.png" width="19" height="19" alt=""> TypeScript Bridge</a> &nbsp;·&nbsp; <a href="https://github.com/Stoobly/stoobly-agent/pull/1079"><img src="https://raw.githubusercontent.com/askarthemasss/askar-portfolio/fc4ad92c8ab5c39a36a05ee523ab2783f82c6aba/public/oss-icons/stoobly.png" width="19" height="19" alt=""> Stoobly Agent</a> &nbsp;·&nbsp; <a href="https://github.com/modelpath-dev/Distill/pull/141"><img src="https://github.githubassets.com/favicons/favicon.svg" width="19" height="19" alt=""> Distill</a> &nbsp;·&nbsp; <a href="https://github.com/Marto69123/devstarter-check/pull/8"><img src="https://github.githubassets.com/favicons/favicon.svg" width="19" height="19" alt=""> DevStarter Check</a> &nbsp;·&nbsp; <a href="https://github.com/fukubie/StockLlama/pull/411"><img src="https://github.githubassets.com/favicons/favicon.svg" width="19" height="19" alt=""> StockLlama</a> &nbsp;·&nbsp; <a href="https://github.com/danielmadii/tailwind-rtl-lint/pull/22"><img src="https://github.githubassets.com/favicons/favicon.svg" width="19" height="19" alt=""> Tailwind RTL Lint</a> &nbsp;·&nbsp; <a href="https://github.com/jeeem/chunk-reload/pull/246"><img src="https://github.githubassets.com/favicons/favicon.svg" width="19" height="19" alt=""> Chunk Reload</a> &nbsp;·&nbsp; <a href="https://github.com/ultradevx/oopsdex/pull/1289"><img src="https://raw.githubusercontent.com/askarthemasss/askar-portfolio/fc4ad92c8ab5c39a36a05ee523ab2783f82c6aba/public/oss-icons/oopsdex.png" width="19" height="19" alt=""> Oopsdex</a></p>
-
-Other selected upstream fixes and reports:
-
-<p><a href="https://github.com/NG-ZORRO/ng-zorro-antd/pull/10122"><img src="https://raw.githubusercontent.com/askarthemasss/askar-portfolio/fc4ad92c8ab5c39a36a05ee523ab2783f82c6aba/public/oss-icons/ng-zorro.png" width="19" height="19" alt=""> NG-ZORRO</a> &nbsp;·&nbsp; <a href="https://github.com/spartan-ng/spartan/pull/2002"><img src="https://raw.githubusercontent.com/askarthemasss/askar-portfolio/fc4ad92c8ab5c39a36a05ee523ab2783f82c6aba/public/oss-icons/spartan.png" width="19" height="19" alt=""> Spartan</a> &nbsp;·&nbsp; <a href="https://github.com/taiga-family/taiga-ui/pull/15701"><img src="https://raw.githubusercontent.com/askarthemasss/askar-portfolio/fc4ad92c8ab5c39a36a05ee523ab2783f82c6aba/public/oss-icons/taiga-ui.png" width="19" height="19" alt=""> Taiga UI</a> &nbsp;·&nbsp; <a href="https://github.com/markedjs/marked/issues/4579"><img src="https://raw.githubusercontent.com/askarthemasss/askar-portfolio/fc4ad92c8ab5c39a36a05ee523ab2783f82c6aba/public/oss-icons/marked.png" width="19" height="19" alt=""> Marked</a> &nbsp;·&nbsp; <a href="https://github.com/ngx-formly/ngx-formly/issues/4312">ngx-formly (assigned)</a></p>
-
-[All external merged PRs](https://github.com/search?q=is%3Apr+is%3Amerged+author%3Aaskarthemasss+-user%3Aaskarthemasss&type=pullrequests) · [GitHub activity](https://github.com/askarthemasss#contribution-activity)
-
-## Engineering experience
-
-**Software Analyst · Enterprise hospitality software**  
-Apr 2023 – present. Work on enterprise property management, guest profiles and operational workflows, including migration from AngularJS 1.x to Angular 16 and subsequent Angular 20 development. Focus on component architecture, state management, API integration, performance, testing and releases.  
-Recognition: Super Squad Award · Team Player Award.
-
-**Zappyworks · Intern to Member Technical Staff**  
-Sep 2021 – Apr 2023. Delivered Zoho business applications, JavaScript widgets, REST API integrations, purchase-order tracking and CRM workflows.
-
-[![GitHub Copilot credential](https://img.shields.io/badge/Microsoft_Pro_Badge-GitHub_Copilot-0078D4?style=flat-square&logo=githubcopilot&logoColor=white)](https://www.credly.com/badges/b92b3514-aa52-4cfd-b99c-b06111af2147/linked_in?t=tnzcxl)
-
-## Writing & learning in public
-
-- [Article archive](https://askar-codes.pages.dev/writing/) — applied AI, software engineering and architecture.
-- [AI lessons on X](https://x.com/askarthemass/status/2114937635479142589) · [FDE roadmap thread](https://x.com/askarthemass/status/2112794019365261591)
-- [YouTube playlists](https://www.youtube.com/@askarcodes/playlists) · [LeetCode profile](https://leetcode.com/u/askarthemasss/)
-
-## GitHub activity
-
-<p align="center">
-  <a href="https://sigil-profile.vercel.app/"><img alt="Sigil contribution heatmap" src=".sigil/heatmap.svg" width="100%"></a>
-</p>
-<p align="center">
-  <a href="https://github.com/askarthemasss"><img alt="GitHub stats" src="https://gitshine.com/api?username=askarthemasss&amp;show_icons=true&amp;theme=tokyonight&amp;hide_border=true&amp;bg_color=0D1117&amp;title_color=A78BFA&amp;icon_color=F472B6&amp;text_color=E2E8F0" width="48%"></a>
-  <a href="https://github.com/askarthemasss#contribution-activity"><img alt="Contribution streak" src="https://streak-stats.demolab.com/?user=askarthemasss&amp;theme=tokyonight&amp;hide_border=true&amp;background=0D1117&amp;ring=A78BFA&amp;fire=F472B6&amp;currStreakLabel=A78BFA" width="48%"></a>
-</p>
-<p align="center">
-  <a href="https://sigil-profile.vercel.app/"><img alt="Sigil contribution rhythm by weekday" src=".sigil/rhythm-dial.svg" width="48%"></a>
-  <a href="https://github.com/askarthemasss?tab=repositories"><img alt="Public repository language distribution" src="https://gitshine.com/api/top-langs/?username=askarthemasss&amp;layout=compact&amp;theme=tokyonight&amp;hide_border=true&amp;bg_color=0D1117&amp;title_color=A78BFA&amp;text_color=E2E8F0" width="48%"></a>
-</p>
-<p align="center">
-  <a href="https://github.com/askarthemasss#contribution-activity"><img alt="Recent GitHub public contribution activity graph" src="https://github-readme-activity-graph.vercel.app/graph?username=askarthemasss&amp;theme=tokyo-night&amp;hide_border=true&amp;area=true" width="100%"></a>
-</p>
-<p align="center">
-  <a href="https://github.com/askarthemasss"><img alt="GitHub trophies" src="https://gitshine.com/trophy?username=askarthemasss&amp;theme=tokyonight&amp;no-frame=true&amp;column=7" width="100%"></a>
-</p>
-
-<sub>Contribution heatmap and rhythm cards rendered with my own <a href="https://sigil-profile.vercel.app/">Sigil</a> — thirteen dark profile cards for any GitHub username. Other widgets are dark-themed public-data cards and may be cached; language mix is not a proficiency rating.</sub>
+</div>
 
 ---
 
-<p align="center">
-  <strong>Build thoughtfully · Test rigorously · Ship useful products</strong>
-</p>
-<p align="center">
-  <a href="https://askar-codes.pages.dev/">Portfolio</a> ·
-  <a href="https://www.linkedin.com/in/mohamed-askar-a-9370a1b2/">LinkedIn</a> ·
-  <a href="mailto:mohamedaskar476@gmail.com">Email</a>
-</p>
+## 👋 About me
+
+I'm **Askar**, a software engineer with **5+ years** of experience (since 2021) who builds AI-powered software that turns models and data into practical products. My foundation is enterprise frontend engineering — large Angular platforms, API integration, performance work — and my direction is applied AI: language and multimodal models, retrieval systems, MCP tooling, and agent workflows that people can actually trust in production.
+
+A thread runs through everything I build: **intent, approval, and evidence**. AI systems should show exactly what they're about to do, get a human's approval where it matters, and leave proof of what happened. You'll see that idea in my agent harness, my evidence workbench, my video studio's upfront model/credit transparency, and even in how I contribute to open source.
+
+By day I'm a **Software Analyst at Agilysys**, building enterprise hospitality software — property management, guest profiles, room availability, operational workflows — in Angular, TypeScript, NgRx and RxJS. I worked on the AngularJS 1.x → Angular 16 migration and later Angular 20 upgrades, consolidated redundant API calls into one optimized request for a **20% page-load improvement** on Guest Profile, and cut application overhead **15%** through NgRx state design. That work earned me Agilysys' **Super Squad** and **Team Player** awards.
+
+Before Agilysys, at **Zappyworks / Aardhraa** (2021–2023), I went from intern to Member Technical Staff building Zoho-suite business apps and REST integrations — and spent 1.5 years customer-facing: gathering requirements, mapping legacy workflows, and translating them into software. That customer-systems grounding is why Forward Deployed Engineering and applied AI product work feel like home.
+
+Outside work I ship small products in public, contribute to open source (including a merged PR in **angular/angular**), and teach what I learn: **50 AI lessons** in text and video, a **27-lesson LangChain series**, and a **Forward Deployed Engineering series** on X and YouTube.
+
+---
+
+## 🚀 What I've built
+
+### [AIToolbox](https://devtoolbox-hub.pages.dev/) — an agent-first developer workbench
+One toolbox for people *and* agents. **129 browser utilities** that run privately in your browser, **37 callable local MCP operations** your AI agent can invoke directly, plus opt-in Social MCP tools, a curated resource catalog, and reusable prompts. Built because my agents kept needing the same small tools I did — now they just call them.
+`React` · `TypeScript` · `MCP` · [Live](https://devtoolbox-hub.pages.dev/) · [Repo](https://github.com/askarthemasss/devtoolbox)
+
+### [Sigil](https://sigil-profile.vercel.app/) — GitHub profile cards, beautifully drawn
+An open-source studio that turns any GitHub username into **31 animated SVG profile cards** — heatmaps, streaks, language charts, OSS impact, punchcards, constellation maps of your repos — in one obsidian design language, with a GitHub Action that commits static copies so they never break. **Every stat card on this profile is generated by Sigil itself.** No signup, no OAuth, no tracking.
+`React` · `TypeScript` · `Hono` · `Cloudflare Workers` · `GitHub GraphQL` · [Studio](https://sigil-profile.vercel.app/) · [Repo](https://github.com/askarthemasss/sigil)
+
+### [Velqora UI](https://velqora-docs.pages.dev/) — a complete Angular component library
+**36 standalone components, 153 interactive examples, 5 ways to bind a field** (Signal, variable, Reactive Forms, Signal Forms, ngModel) — published on npm as [`velqora-ui`](https://www.npmjs.com/package/velqora-ui). The library I always wanted for Angular forms and UI, built to production standard with docs to match.
+`Angular 22` · `TypeScript` · `RxJS` · [Docs](https://velqora-docs.pages.dev/) · [npm](https://www.npmjs.com/package/velqora-ui) · [Repo](https://github.com/askarthemasss/velqora-ui)
+
+### Ozzlo — an AI video production studio *(private preview)*
+A studio for AI cinema: short clips with synchronized audio, start-frame conditioning, video extension, and iterative editing in authenticated workflows. Its design rule is transparency — users see the model, resolution, credits, and exact prompt upfront, with no silent substitution and no forced draft step.
+`Angular` · `TypeScript` · `Express` · `Gemini` · `Firebase`
+
+### Lector — learn by listening *(private preview)*
+A hands-free AI voice tutor that turns official documentation into interactive, voice-led lessons through MCP-backed retrieval, with authenticated sessions and persistent progress. Documentation you can talk to.
+`Angular` · `TypeScript` · `Gemini` · `MCP SDK` · `Firebase/Firestore` · `Express`
+
+### [Proof-of-Fit](https://github.com/askarthemasss/proof-of-fit) — prove the integration, not the claim
+A full-stack AI evidence workbench: requirement and release evidence inspection with local hybrid search and reranking, cited results, approval-bound scripted MCP tools, and tenant-scoped vector memory. Built for the moment someone asks "does it actually work?" — and deserves a cited answer.
+`Angular` · `FastAPI` · `PostgreSQL` · `MCP`
+
+### [Auvrez + Pilot](https://github.com/askarthemasss/auvrez) — an agent harness with approval gates
+A local-first agent harness and persistent-agent pilot built on intent, approval, and evidence: typed and vetted capabilities, durable owner approvals, failure recovery, and independent readback that distinguishes verified effects from uncertain outcomes. The agent can request — it can never approve or dispatch on its own.
+`TypeScript` · `Node.js` · `Mastra` · `SQLite` · `MCP`
+
+### [Lumina](https://github.com/askarthemasss/lumina) — your files, answering back
+A native macOS knowledge tool that indexes your local files for search and retrieval-augmented answers, privacy-first and on-device. Personal RAG without sending your life to a cloud.
+`Swift` · `macOS` · `RAG`
+
+### [RoleMentor AI](https://rolementor.lovable.app/) — a mirror made of questions
+An AI interview-prep platform: practice conversations tailored to real role requirements, role decoding, and structured agent evaluation with feedback you can act on.
+`React` · `TypeScript` · `Supabase` · [Live](https://rolementor.lovable.app/)
+
+### [LTReee](https://ltreee.app/) — one link, your whole universe
+A lightweight link-in-bio page builder designed for speed and minimal bandwidth — everything you are, behind a single fast link.
+[Live](https://ltreee.app/)
+
+---
+
+## 🤖 How I work with AI agents
+
+I don't just build agent systems — I run my whole workflow with them. **Muse**, **ChatGPT Dot**, and **Grok Bot** are my personal AI agents for planning, research, and building in public. For code I work daily with **Codex**, **Claude Code**, **Grok Build**, **GitHub Copilot**, and **Antigravity** — delegating well-scoped work, reviewing every diff, and keeping approval gates human. **Google AI Studio** and **Lovable** are where I prototype AI products fast before hardening them. The pattern that works: agents propose, evidence decides, I approve.
+
+<sub>Agent engineering: RAG & hybrid retrieval · MCP & tool calling · agent orchestration · evals · guardrails & approvals · structured outputs</sub>
+
+**Engineering toolkit:** TypeScript · JavaScript · Angular (Signals, RxJS, NgRx) · React · Python · Swift · Tailwind CSS · FastAPI · Node.js · REST APIs · PostgreSQL · SQLite · Firebase · Docker · GitHub Actions · Cloudflare · Vercel · Jest · Azure DevOps
+
+---
+
+## 🌍 Open source
+
+Contributor since December 2026 — small, real fixes in real repos, reviewed properly. **11 merged PRs** so far, including **angular/angular**:
+
+| Repo | Contribution |
+|---|---|
+| [angular/angular #72729](https://github.com/angular/angular/pull/72729) | docs: runnable input/output binding test example |
+| [neomjs/neo #25424](https://github.com/neomjs/neo/pull/25424) | fix(form): fall back to supplied inputPattern |
+| [Stoobly/stoobly-agent #1079](https://github.com/Stoobly/stoobly-agent/pull/1079) | test(settings): retries rewind comment-only files |
+| [betterlib/typescript-bridge #163](https://github.com/betterlib/typescript-bridge/pull/163) | feat: export capability feature list |
+| [fukubie/StockLlama #411](https://github.com/fukubie/StockLlama/pull/411) | fix(ui): saved light theme before first paint |
+| [modelpath-dev/Distill #141](https://github.com/modelpath-dev/Distill/pull/141) | fix(init): reject empty --model |
+| [BeyteFlow/errlens #105](https://github.com/BeyteFlow/errlens/pull/105) | fix: preserve UTF-8 stack paths across stderr chunks |
+| [Marto69123/devstarter-check #8](https://github.com/Marto69123/devstarter-check/pull/8) | feat: publish JSON schema for configuration |
+| [ultradevx/oopsdex #1289](https://github.com/ultradevx/oopsdex/pull/1289) | docs: Angular NG0203 injection-context entry |
+| [danielmadii/tailwind-rtl-lint #22](https://github.com/danielmadii/tailwind-rtl-lint/pull/22) | fix: detect Angular single-class bindings |
+| [jeeem/chunk-reload #246](https://github.com/jeeem/chunk-reload/pull/246) | docs: Angular guide — my first merged external PR |
+
+**In progress:** approved work in [spartan-ng](https://github.com/spartan-ng/spartan/pull/1996), open PRs in [Taiga UI](https://github.com/taiga-family/taiga-ui/pull/15701) and [NG-ZORRO](https://github.com/NG-ZORRO/ng-zorro-antd/pull/10122), and assigned [ngx-formly](https://github.com/ngx-formly/ngx-formly/issues/4310) issues.
+
+---
+
+## 💼 Experience
+
+**Software Analyst — Agilysys** · Apr 2023 – present
+Enterprise hospitality platforms (property management, guest profiles, room availability) in Angular/TypeScript/NgRx/RxJS. AngularJS → Angular 16 migration, later Angular 20. 20% Guest Profile page-load improvement, 15% overhead reduction via NgRx. ★ Super Squad Award · ★ Team Player Award · ★ [Microsoft GitHub Copilot Pro badge](https://www.credly.com/badges/b92b3514-aa52-4cfd-b99c-b06111af2147/linked_in?t=tnzcxl)
+
+**Member Technical Staff — Zappyworks / Aardhraa** · Sept 2021 – Apr 2023
+Intern → Member Technical Staff. Zoho-suite business apps, JavaScript widgets, REST integrations, automated purchase-order and CRM lead workflows — 1.5 years customer-facing, translating legacy workflows into software.
+
+---
+
+## ✍️ Writing & teaching
+
+- 📚 [**50 AI lessons (text)**](https://x.com/askarthemass/status/2135239983489561056) — AI for Software Engineers, Lessons 1–50 on X
+- 🎬 [**50 AI lessons (video)**](https://x.com/askarthemass/status/2135595284101230863) + [YouTube AI Course playlist](https://www.youtube.com/playlist?list=PLXnK82anLH5k)
+- 🦜 [**27 LangChain lessons**](https://x.com/askarthemass/status/2132263751957303510)
+- 🚀 [**Forward Deployed Engineering series**](https://x.com/askarthemass/status/2112794019365261591) — articles + EP00–EP15 videos
+- 📝 [**Article archive**](https://askar-codes.pages.dev/writing/) — Applied AI with LangChain · Engineering & data delivery
+- ▶️ [**Askar Codes on YouTube**](https://www.youtube.com/@askarcodes)
+
+---
+
+## 📊 GitHub, drawn by Sigil
+
+<div align="center">
+
+<img src=".profile/sigil/overview.svg" alt="Sigil overview" width="100%"/>
+<img src=".profile/sigil/heatmap.svg" alt="Sigil contribution heatmap" width="100%"/>
+
+</div>
+
+### Activity & rhythm
+
+<table>
+<tr>
+<td width="50%"><img src=".profile/sigil/streak.svg" alt="Streak"/><br/><sub><b>Streak</b> — current & longest contribution streaks</sub></td>
+<td width="50%"><img src=".profile/sigil/activity.svg" alt="Activity"/><br/><sub><b>Activity</b> — contribution flow over time</sub></td>
+</tr>
+<tr>
+<td width="50%"><img src=".profile/sigil/skyline.svg" alt="Skyline"/><br/><sub><b>Skyline</b> — contributions as a city skyline</sub></td>
+<td width="50%"><img src=".profile/sigil/almanac.svg" alt="Almanac"/><br/><sub><b>Almanac</b> — the year in review</sub></td>
+</tr>
+<tr>
+<td width="50%"><img src=".profile/sigil/rhythm-dial.svg" alt="Rhythm Dial"/><br/><sub><b>Rhythm Dial</b> — weekday contribution radar</sub></td>
+<td width="50%"><img src=".profile/sigil/punchcard.svg" alt="Punchcard"/><br/><sub><b>Punchcard</b> — weekday × hour heatmap</sub></td>
+</tr>
+<tr>
+<td width="50%"><img src=".profile/sigil/circadian.svg" alt="Circadian"/><br/><sub><b>Circadian</b> — commits by hour of day</sub></td>
+<td width="50%"><img src=".profile/sigil/monthly-yoy.svg" alt="Monthly YoY"/><br/><sub><b>Monthly</b> — month-by-month contributions</sub></td>
+</tr>
+<tr>
+<td width="50%"><img src=".profile/sigil/contribution-mix.svg" alt="Contribution Mix"/><br/><sub><b>Contribution Mix</b> — commits, PRs, issues by month</sub></td>
+<td width="50%"><img src=".profile/sigil/achievements.svg" alt="Achievements"/><br/><sub><b>Achievements</b> — badge shelf</sub></td>
+</tr>
+</table>
+
+### Languages
+
+<table>
+<tr>
+<td width="50%"><img src=".profile/sigil/languages.svg" alt="Languages"/><br/><sub><b>Languages</b> — what I build with</sub></td>
+<td width="50%"><img src=".profile/sigil/language-trend.svg" alt="Language Trend"/><br/><sub><b>Language Trend</b> — stack evolution by quarter</sub></td>
+</tr>
+<tr>
+<td width="50%"><img src=".profile/sigil/language-repo-matrix.svg" alt="Language × Repo Matrix"/><br/><sub><b>Language × Repo</b> — matrix across projects</sub></td>
+<td width="50%"><img src=".profile/sigil/topic-radar.svg" alt="Topic Radar"/><br/><sub><b>Topic Radar</b> — themes across my repos</sub></td>
+</tr>
+</table>
+
+### Repos & reach
+
+<table>
+<tr>
+<td width="50%"><img src=".profile/sigil/constellation.svg" alt="Constellation"/><br/><sub><b>Constellation</b> — top repos as stars</sub></td>
+<td width="50%"><img src=".profile/sigil/pinned-ledger.svg" alt="Pinned Ledger"/><br/><sub><b>Pinned Ledger</b> — flagship repos at a glance</sub></td>
+</tr>
+<tr>
+<td width="50%"><img src=".profile/sigil/repo.svg" alt="Repo spotlight"/><br/><sub><b>Repo Spotlight</b> — featured project</sub></td>
+<td width="50%"><img src=".profile/sigil/repo-health.svg" alt="Repo Health"/><br/><sub><b>Repo Health</b> — freshness & open work</sub></td>
+</tr>
+<tr>
+<td width="50%"><img src=".profile/sigil/repo-bubble-map.svg" alt="Repo Bubble Map"/><br/><sub><b>Bubble Map</b> — repo age vs activity</sub></td>
+<td width="50%"><img src=".profile/sigil/stars-forks-scatter.svg" alt="Stars vs Forks"/><br/><sub><b>Stars vs Forks</b> — reach scatter</sub></td>
+</tr>
+<tr>
+<td width="50%"><img src=".profile/sigil/stars-growth.svg" alt="Stars Growth"/><br/><sub><b>Stars Growth</b> — cumulative reach</sub></td>
+<td width="50%"><img src=".profile/sigil/follower-growth.svg" alt="Follower Growth"/><br/><sub><b>Followers</b> — growth over time</sub></td>
+</tr>
+<tr>
+<td width="50%"><img src=".profile/sigil/release-cadence.svg" alt="Release Cadence"/><br/><sub><b>Release Cadence</b> — shipping rhythm</sub></td>
+<td width="50%"><img src=".profile/sigil/oss-impact.svg" alt="OSS Impact"/><br/><sub><b>OSS Impact</b> — merged PRs by org</sub></td>
+</tr>
+</table>
+
+### Flow & quality
+
+<table>
+<tr>
+<td width="50%"><img src=".profile/sigil/pr-cycle-time.svg" alt="PR Cycle Time"/><br/><sub><b>PR Flow</b> — merged PRs by month</sub></td>
+<td width="50%"><img src=".profile/sigil/issue-flow.svg" alt="Issue Flow"/><br/><sub><b>Issue Flow</b> — opened vs closed</sub></td>
+</tr>
+<tr>
+<td width="50%"><img src=".profile/sigil/commit-size-histogram.svg" alt="Commit Size"/><br/><sub><b>Commit Size</b> — change-size distribution</sub></td>
+<td width="50%"><img src=".profile/sigil/code-churn.svg" alt="Code Churn"/><br/><sub><b>Code Churn</b> — additions vs deletions</sub></td>
+</tr>
+</table>
+
+<div align="center">
+
+<sub>All 31 cards generated by <a href="https://sigil-profile.vercel.app/">Sigil</a> — my own open-source profile-card studio. <a href="https://github.com/askarthemasss/sigil">Make yours →</a></sub>
+
+</div>
+
+---
+
+<div align="center">
+
+**Mohamed Askar** · Chennai, India · Tamil (native) · English (professional)
+
+[Portfolio](https://askar-codes.pages.dev/) · [X @askarthemass](https://x.com/askarthemass) · [YouTube](https://www.youtube.com/@askarcodes) · [LinkedIn](https://www.linkedin.com/in/mohamed-askar-a-9370a1b2/) · mohamedaskar476@gmail.com
+
+<sub>Building useful AI systems, end to end — intent, approval, evidence.</sub>
+
+</div>
