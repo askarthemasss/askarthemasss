@@ -2,10 +2,10 @@
 <p align="center"><strong>AI Engineer · Applied AI &amp; Product Engineering</strong></p>
 
 <p align="center">
-  <a href="https://askar-codes.pages.dev/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-6366F1?style=for-the-badge&logo=googlechrome&logoColor=white"></a>
-  <a href="https://www.linkedin.com/in/mohamed-askar-a-9370a1b2/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
-  <a href="https://x.com/askarthemass"><img alt="X" src="https://img.shields.io/badge/X-111827?style=for-the-badge&logo=x&logoColor=white"></a>
-  <a href="https://www.youtube.com/@askarcodes"><img alt="YouTube" src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white"></a>
+  <a href="https://askar-codes.pages.dev/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-6366F1?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white"></a>
+  <a href="https://www.linkedin.com/in/mohamed-askar-a-9370a1b2/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white"></a>
+  <a href="https://x.com/askarthemass"><img alt="X" src="https://img.shields.io/badge/X-111827?style=for-the-badge&amp;logo=x&amp;logoColor=white"></a>
+  <a href="https://www.youtube.com/@askarcodes"><img alt="YouTube" src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&amp;logo=youtube&amp;logoColor=white"></a>
 </p>
 
 I bring **5+ years of software engineering experience, beginning in 2021**, to applied AI. My background is building enterprise applications and integrating APIs; my current hands-on work spans multimodal AI, retrieval, tool-using agents and full-stack product development. I build with a focus on tested behavior, usable interfaces and evidence of what actually works.
@@ -23,19 +23,19 @@ Based in Chennai, India. Interested in AI Engineering and Forward-Deployed Engin
 | **Reliability** | Regression tests, retrieval/evaluation metrics, guardrails, reproducible builds, CI/CD and deployment verification. |
 
 <p>
-  <img alt="OpenAI" src="https://img.shields.io/badge/OpenAI-111827?style=flat-square&logo=openai&logoColor=white">
-  <img alt="Angular" src="https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white">
-  <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white">
-  <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white">
-  <img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white">
-  <img alt="Node.js" src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white">
-  <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white">
-  <img alt="Swift" src="https://img.shields.io/badge/Swift-F05138?style=flat-square&logo=swift&logoColor=white">
-  <img alt="React" src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black">
-  <img alt="Docker" src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white">
-  <img alt="GitHub Actions" src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white">
-  <img alt="Cloudflare" src="https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white">
-  <img alt="Vercel" src="https://img.shields.io/badge/Vercel-111827?style=flat-square&logo=vercel&logoColor=white">
+  <img alt="OpenAI" src="https://img.shields.io/badge/OpenAI-111827?style=flat-square&amp;logo=openai&amp;logoColor=white">
+  <img alt="Angular" src="https://img.shields.io/badge/Angular-DD0031?style=flat-square&amp;logo=angular&amp;logoColor=white">
+  <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&amp;logo=typescript&amp;logoColor=white">
+  <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat-square&amp;logo=python&amp;logoColor=white">
+  <img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&amp;logo=fastapi&amp;logoColor=white">
+  <img alt="Node.js" src="https://img.shields.io/badge/Node.js-339933?style=flat-square&amp;logo=nodedotjs&amp;logoColor=white">
+  <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&amp;logo=postgresql&amp;logoColor=white">
+  <img alt="Swift" src="https://img.shields.io/badge/Swift-F05138?style=flat-square&amp;logo=swift&amp;logoColor=white">
+  <img alt="React" src="https://img.shields.io/badge/React-61DAFB?style=flat-square&amp;logo=react&amp;logoColor=black">
+  <img alt="Docker" src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&amp;logo=docker&amp;logoColor=white">
+  <img alt="GitHub Actions" src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&amp;logo=githubactions&amp;logoColor=white">
+  <img alt="Cloudflare" src="https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&amp;logo=cloudflare&amp;logoColor=white">
+  <img alt="Vercel" src="https://img.shields.io/badge/Vercel-111827?style=flat-square&amp;logo=vercel&amp;logoColor=white">
 </p>
 
 **Also working with:** Angular Signals and Signal Forms, RxJS, NgRx, SQLite, Firebase, MCP SDKs, Jest, Chromium tests and Azure DevOps.
@@ -48,13 +48,13 @@ Based in Chennai, India. Interested in AI Engineering and Forward-Deployed Engin
 | :--- | :--- | :--- |
 | **AIToolbox** | Local-first developer utilities and AI agent tooling: 129 browser tools, 37 deterministic local MCP operations and four opt-in social operations. The static browser app and local MCP runtime are separate. | [Website](https://devtoolbox-hub.pages.dev/) · [Agent Hub](https://devtoolbox-hub.pages.dev/agents) · [Source](https://github.com/askarthemasss/devtoolbox) |
 | **Velqora UI** | Angular component library and interactive docs: 36 standalone controls, 153 examples, Signals, Signal Forms and ControlValueAccessor support. Source and docs include the tested 0.3.2 candidate; npm publishes releases separately. | [Component studio](https://velqora-docs.pages.dev/) · [Guides](https://velqora-docs.pages.dev/components/) · [Source](https://github.com/askarthemasss/velqora-ui) · [npm](https://www.npmjs.com/package/velqora-ui) |
-| **Sigil** | Open-source GitHub profile-card studio with 13 visualizations and a browser-based public-data explorer. The GitHub Action supports static SVG export; the optional hosted render Worker is not deployed. | [Studio](https://sigil-cvt.pages.dev/) · [Source](https://github.com/askarthemasss/sigil) |
-| **Portfolio** | Angular static-prerendered portfolio with project case studies, technical writing, accessible and responsive layouts, and independent hosting. | [Cloudflare](https://askar-codes.pages.dev/) · [Vercel](https://askar-codes.vercel.app/) · [Source](https://github.com/askarthemasss/askar-portfolio) |
+| **Sigil** | Open-source GitHub profile-card studio with 13 visualizations and a browser-based public-data explorer. The GitHub Action supports static SVG export; the optional hosted render Worker is not deployed. | [Studio](https://sigil-cvt.pages.dev/) · [API Explorer](https://sigil-cvt.pages.dev/explorer) · [Source](https://github.com/askarthemasss/sigil) |
+| **Portfolio** | Angular static-prerendered portfolio with selected projects, technical writing, accessible and responsive layouts, and independent hosting. | [Cloudflare](https://askar-codes.pages.dev/) · [Vercel](https://askar-codes.vercel.app/) · [Source](https://github.com/askarthemasss/askar-portfolio) |
 
 <p>
   <a href="https://github.com/askarthemasss/devtoolbox/actions/workflows/ci.yml"><img alt="AIToolbox CI" src="https://github.com/askarthemasss/devtoolbox/actions/workflows/ci.yml/badge.svg?branch=main"></a>
   <a href="https://github.com/askarthemasss/velqora-ui/actions/workflows/ci.yml"><img alt="Velqora CI" src="https://github.com/askarthemasss/velqora-ui/actions/workflows/ci.yml/badge.svg?branch=main"></a>
-  <a href="https://www.npmjs.com/package/velqora-ui"><img alt="Velqora published npm version" src="https://img.shields.io/npm/v/velqora-ui?logo=npm&label=Velqora%20UI"></a>
+  <a href="https://www.npmjs.com/package/velqora-ui"><img alt="Velqora published npm version" src="https://img.shields.io/npm/v/velqora-ui?logo=npm&amp;label=Velqora%20UI"></a>
   <a href="https://github.com/askarthemasss/askar-portfolio/actions/workflows/ci.yml"><img alt="Portfolio CI" src="https://github.com/askarthemasss/askar-portfolio/actions/workflows/ci.yml/badge.svg?branch=main"></a>
 </p>
 
@@ -79,6 +79,28 @@ Proof-of-Fit and Auvrez are reproducible local projects, not hosted AI services.
 
 [More project context and experience →](https://askar-codes.pages.dev/#projects)
 
+## Open source
+
+I contribute upstream with reproducible bug reports, narrowly scoped fixes, regression tests and documentation. I value real impact and a reviewable history over contribution counts.
+
+**Selected merged contributions** — each link points to a merged upstream PR authored by me.
+
+| Project | Contribution |
+| :--- | :--- |
+| <img alt="" src="https://raw.githubusercontent.com/askarthemasss/askar-portfolio/fc4ad92c8ab5c39a36a05ee523ab2783f82c6aba/public/oss-icons/angular.png" width="18"> **Angular** | [Runnable signal input and output binding test example](https://github.com/angular/angular/pull/72729) |
+| <img alt="" src="https://raw.githubusercontent.com/askarthemasss/askar-portfolio/fc4ad92c8ab5c39a36a05ee523ab2783f82c6aba/public/oss-icons/neo.png" width="18"> **Neo.mjs** | [Fixed missing country-specific input pattern fallback](https://github.com/neomjs/neo/pull/25424) |
+| <img alt="" src="https://raw.githubusercontent.com/askarthemasss/askar-portfolio/fc4ad92c8ab5c39a36a05ee523ab2783f82c6aba/public/oss-icons/errlens.png" width="18"> **ErrLens** | [Preserved UTF-8 stack paths split across stderr chunks](https://github.com/BeyteFlow/errlens/pull/105) |
+| <img alt="" src="https://raw.githubusercontent.com/askarthemasss/askar-portfolio/fc4ad92c8ab5c39a36a05ee523ab2783f82c6aba/public/oss-icons/typescript-bridge.png" width="18"> **TypeScript Bridge** | [Exported capability features for consumers](https://github.com/betterlib/typescript-bridge/pull/163) |
+| <img alt="" src="https://raw.githubusercontent.com/askarthemasss/askar-portfolio/fc4ad92c8ab5c39a36a05ee523ab2783f82c6aba/public/oss-icons/stoobly.png" width="18"> **Stoobly Agent** | [Regression test for retrying comment-only settings files](https://github.com/Stoobly/stoobly-agent/pull/1079) |
+| **Distill** | [Rejected an empty model argument before download or save](https://github.com/modelpath-dev/Distill/pull/141) |
+| **DevStarter Check** | [Published JSON Schema for configuration](https://github.com/Marto69123/devstarter-check/pull/8) |
+| **StockLlama** | [Applied saved light theme before first paint](https://github.com/fukubie/StockLlama/pull/411) |
+| **Tailwind RTL Lint** | [Detected Angular single-class bindings](https://github.com/danielmadii/tailwind-rtl-lint/pull/22) |
+| **Chunk Reload** | [Added an Angular integration guide](https://github.com/jeeem/chunk-reload/pull/246) |
+| <img alt="" src="https://raw.githubusercontent.com/askarthemasss/askar-portfolio/fc4ad92c8ab5c39a36a05ee523ab2783f82c6aba/public/oss-icons/oopsdex.png" width="18"> **Oopsdex** | [Documented Angular NG0203 injection-context error](https://github.com/ultradevx/oopsdex/pull/1289) |
+
+[![Neo.mjs contributor](https://img.shields.io/badge/Neo.mjs-Contributor-2684FF?style=flat-square)](https://neomjs.com/badges/askarthemasss-59427434/) · [All merged external PRs](https://github.com/search?q=is%3Apr+is%3Amerged+author%3Aaskarthemasss+-user%3Aaskarthemasss&type=pullrequests) · [GitHub contribution activity](https://github.com/askarthemasss#contribution-activity)
+
 ## Engineering experience
 
 **Software Analyst · Enterprise hospitality software**  
@@ -96,50 +118,31 @@ Sep 2021 – Apr 2023. Delivered Zoho business applications, JavaScript widgets,
 - [AI lessons on X](https://x.com/askarthemass/status/2114937635479142589) · [FDE roadmap thread](https://x.com/askarthemass/status/2112794019365261591)
 - [YouTube playlists](https://www.youtube.com/@askarcodes/playlists) · [LeetCode profile](https://leetcode.com/u/askarthemasss/)
 
-## Stats
+## GitHub activity
 
-<div align="center">
+<p align="center">
+  <a href="https://github.com/askarthemasss#contribution-activity">
+    <img alt="Recent public GitHub contribution activity" src="https://github-readme-activity-graph.vercel.app/graph?username=askarthemasss&amp;theme=github-compact&amp;hide_border=true" width="100%">
+  </a>
+</p>
+<p align="center">
+  <a href="https://github.com/askarthemasss#contribution-activity">
+    <img alt="GitHub contribution streak" src="https://streak-stats.demolab.com?user=askarthemasss&amp;theme=github-dark-blue&amp;hide_border=true" height="165">
+  </a>
+  <a href="https://github.com/askarthemasss?tab=repositories">
+    <img alt="Repository language distribution" src="https://gitshine.com/api/top-langs/?username=askarthemasss&amp;layout=compact&amp;theme=radical&amp;hide_border=true&amp;bg_color=0D1117&amp;title_color=A78BFA&amp;text_color=E2E8F0" height="165">
+  </a>
+</p>
 
-<a href="https://github.com/askarthemasss"><img alt="GitHub stats" src="https://gitshine.com/api?username=askarthemasss&show_icons=true&theme=radical&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=F472B6&text_color=E2E8F0&ring_color=A78BFA" height="165" /></a>
-<a href="https://github.com/askarthemasss?tab=repositories"><img alt="Top languages" src="https://gitshine.com/api/top-langs/?username=askarthemasss&layout=compact&theme=radical&hide_border=true&bg_color=0D1117&title_color=A78BFA&text_color=E2E8F0" height="165" /></a>
-
-<br/>
-
-<a href="https://github.com/askarthemasss"><img alt="GitHub streak" src="https://streak-stats.demolab.com?user=askarthemasss&theme=radical&hide_border=true&background=0D1117&ring=A78BFA&fire=F472B6&currStreakLabel=A78BFA" width="55%" /></a>
-
-<br/>
-
-<a href="https://github.com/askarthemasss"><img src="https://gitshine.com/graph?username=askarthemasss&theme=react-dark&bg_color=0D1117&color=A78BFA&line=F472B6&point=E2E8F0&area=true&hide_border=true" width="90%" alt="Contribution activity graph" /></a>
-
-<br/>
-
-<a href="https://github.com/askarthemasss"><img src="https://gitshine.com/trophy?username=askarthemasss&theme=radical&no-frame=true&margin-w=15" width="90%" alt="GitHub trophies" /></a>
-
-<br/>
-
-<a href="https://github.com/askarthemasss"><img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=askarthemasss&theme=radical" width="90%" alt="Profile details" /></a>
-
-<br/>
-
-<a href="https://github.com/askarthemasss?tab=repositories"><img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=askarthemasss&theme=radical" width="44%" alt="Repositories per language" /></a>
-<a href="https://github.com/askarthemasss"><img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=askarthemasss&theme=radical" width="44%" alt="Most commit language" /></a>
-
-<br/>
-
-<a href="https://github.com/askarthemasss"><img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=askarthemasss&theme=radical&utcOffset=5.5" width="44%" alt="Productive time (IST)" /></a>
-<a href="https://leetcode.com/u/askarthemasss/"><img src="https://leetcard.jacoblin.cool/askarthemasss?theme=dark&font=Inter&ext=heatmap" width="44%" alt="LeetCode stats" /></a>
-
-</div>
+<sub>Public-data visualizations from free third-party widgets may be cached. Repository language distribution is not a proficiency rating. See the linked GitHub history for authoritative activity.</sub>
 
 ---
 
-<div align="center">
-
-`build · measure · ship · hand off`
-
-[![X](https://img.shields.io/badge/X-0f0f0f?style=for-the-badge&logo=x&logoColor=white)](https://x.com/askarthemass)
-[![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@askarcodes)
-[![Portfolio](https://img.shields.io/badge/Portfolio-6366F1?style=for-the-badge)](https://askar-codes.pages.dev)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mohamedaskar476@gmail.com)
-
-</div>
+<p align="center">
+  <strong>Build thoughtfully · Test rigorously · Ship useful products</strong>
+</p>
+<p align="center">
+  <a href="https://askar-codes.pages.dev/">Portfolio</a> ·
+  <a href="https://www.linkedin.com/in/mohamed-askar-a-9370a1b2/">LinkedIn</a> ·
+  <a href="mailto:mohamedaskar476@gmail.com">Email</a>
+</p>
