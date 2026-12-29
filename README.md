@@ -10,23 +10,28 @@
 
 **5+ years in software engineering (since 2021).** I build applied AI tools, retrieval systems, multimodal workflows and agent integrations on top of a foundation in enterprise frontend engineering and API integration. Based in Chennai, India; interested in AI Engineering and Forward-Deployed Engineering.
 
+## AI agents & platforms
+
+**Personal AI agents**  
+<img alt="Muse" src=".profile/skills/muse.svg">
+<img alt="ChatGPT Dot" src=".profile/skills/chatgpt-dot.svg">
+<img alt="Grok Bot" src=".profile/skills/grok-bot.svg">
+
+**AI coding agents**  
+<img alt="Codex" src=".profile/skills/codex.svg">
+<img alt="Claude Code" src=".profile/skills/claude-code.svg">
+<img alt="Grok Build" src=".profile/skills/grok-build.svg">
+<img alt="GitHub Copilot" src=".profile/skills/github-copilot.svg">
+<img alt="Antigravity" src=".profile/skills/antigravity.svg">
+
+**AI build platforms**  
+<img alt="Google AI Studio" src=".profile/skills/google-ai-studio.svg">
+<img alt="Lovable" src=".profile/skills/lovable.svg">
+<img alt="Codex" src=".profile/skills/codex.svg">
+
+<sub>Agent engineering: RAG &amp; hybrid retrieval · MCP &amp; tool calling · agent orchestration · evals · guardrails &amp; approvals · structured outputs</sub>
+
 ## Engineering toolkit
-
-**AI &amp; models**  
-<img alt="LLM APIs (OpenAI, Gemini)" src=".profile/skills/llm-apis-openai-gemini.svg">
-<img alt="Multimodal AI" src=".profile/skills/multimodal-ai.svg">
-<img alt="Prompt engineering" src=".profile/skills/prompt-engineering.svg">
-<img alt="Structured outputs" src=".profile/skills/structured-outputs.svg">
-<img alt="RAG" src=".profile/skills/rag.svg">
-<img alt="Embeddings" src=".profile/skills/embeddings.svg">
-<img alt="Hybrid retrieval" src=".profile/skills/hybrid-retrieval.svg">
-
-**Agents &amp; reliability**  
-<img alt="MCP &amp; tool calling" src=".profile/skills/mcp-tool-calling.svg">
-<img alt="Agent orchestration" src=".profile/skills/agent-orchestration.svg">
-<img alt="Evals" src=".profile/skills/evals.svg">
-<img alt="Guardrails &amp; approvals" src=".profile/skills/guardrails-approvals.svg">
-<img alt="OpenTelemetry" src=".profile/skills/opentelemetry.svg">
 
 **Languages &amp; UI**  
 <img alt="TypeScript" src=".profile/skills/typescript.svg">
@@ -61,7 +66,7 @@
 **Live web tools**  
 <a href="https://devtoolbox-hub.pages.dev/"><img alt="AIToolbox" src="https://img.shields.io/badge/AIToolbox-4F46E5?style=flat-square&amp;logo=github&amp;logoColor=white"></a>
 <a href="https://velqora-docs.pages.dev/"><img alt="Velqora UI" src="https://img.shields.io/badge/Velqora%20UI-7C3AED?style=flat-square&amp;logo=angular&amp;logoColor=white"></a>
-<a href="https://sigil-cvt.pages.dev/"><img alt="Sigil" src="https://img.shields.io/badge/Sigil-0F766E?style=flat-square&amp;logo=github&amp;logoColor=white"></a>
+<a href="https://sigil-profile.vercel.app/"><img alt="Sigil" src="https://img.shields.io/badge/Sigil-0F766E?style=flat-square&amp;logo=github&amp;logoColor=white"></a>
 <a href="https://askar-codes.pages.dev/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-6366F1?style=flat-square&amp;logo=googlechrome&amp;logoColor=white"></a>
 <a href="https://rolementor.lovable.app/"><img alt="RoleMentor AI" src="https://img.shields.io/badge/RoleMentor%20AI-2563EB?style=flat-square&amp;logo=googlechrome&amp;logoColor=white"></a>
 <a href="https://ltreee.app/"><img alt="LTReee" src="https://img.shields.io/badge/LTReee-0D9488?style=flat-square&amp;logo=googlechrome&amp;logoColor=white"></a>
@@ -82,7 +87,7 @@ Verified merged upstream contributions:
 
 Other selected upstream fixes and reports:
 
-<p><a href="https://github.com/NG-ZORRO/ng-zorro-antd/pull/10122"><img src="https://raw.githubusercontent.com/askarthemasss/askar-portfolio/fc4ad92c8ab5c39a36a05ee523ab2783f82c6aba/public/oss-icons/ng-zorro.png" width="19" height="19" alt=""> NG-ZORRO</a> &nbsp;·&nbsp; <a href="https://github.com/spartan-ng/spartan/pull/2002"><img src="https://raw.githubusercontent.com/askarthemasss/askar-portfolio/fc4ad92c8ab5c39a36a05ee523ab2783f82c6aba/public/oss-icons/spartan.png" width="19" height="19" alt=""> Spartan</a> &nbsp;·&nbsp; <a href="https://github.com/taiga-family/taiga-ui/pull/15701"><img src="https://raw.githubusercontent.com/askarthemasss/askar-portfolio/fc4ad92c8ab5c39a36a05ee523ab2783f82c6aba/public/oss-icons/taiga-ui.png" width="19" height="19" alt=""> Taiga UI</a> &nbsp;·&nbsp; <a href="https://github.com/markedjs/marked/issues/4579"><img src="https://raw.githubusercontent.com/askarthemasss/askar-portfolio/fc4ad92c8ab5c39a36a05ee523ab2783f82c6aba/public/oss-icons/marked.png" width="19" height="19" alt=""> Marked</a></p>
+<p><a href="https://github.com/NG-ZORRO/ng-zorro-antd/pull/10122"><img src="https://raw.githubusercontent.com/askarthemasss/askar-portfolio/fc4ad92c8ab5c39a36a05ee523ab2783f82c6aba/public/oss-icons/ng-zorro.png" width="19" height="19" alt=""> NG-ZORRO</a> &nbsp;·&nbsp; <a href="https://github.com/spartan-ng/spartan/pull/2002"><img src="https://raw.githubusercontent.com/askarthemasss/askar-portfolio/fc4ad92c8ab5c39a36a05ee523ab2783f82c6aba/public/oss-icons/spartan.png" width="19" height="19" alt=""> Spartan</a> &nbsp;·&nbsp; <a href="https://github.com/taiga-family/taiga-ui/pull/15701"><img src="https://raw.githubusercontent.com/askarthemasss/askar-portfolio/fc4ad92c8ab5c39a36a05ee523ab2783f82c6aba/public/oss-icons/taiga-ui.png" width="19" height="19" alt=""> Taiga UI</a> &nbsp;·&nbsp; <a href="https://github.com/markedjs/marked/issues/4579"><img src="https://raw.githubusercontent.com/askarthemasss/askar-portfolio/fc4ad92c8ab5c39a36a05ee523ab2783f82c6aba/public/oss-icons/marked.png" width="19" height="19" alt=""> Marked</a> &nbsp;·&nbsp; <a href="https://github.com/ngx-formly/ngx-formly/issues/4312">ngx-formly (assigned)</a></p>
 
 [All external merged PRs](https://github.com/search?q=is%3Apr+is%3Amerged+author%3Aaskarthemasss+-user%3Aaskarthemasss&type=pullrequests) · [GitHub activity](https://github.com/askarthemasss#contribution-activity)
 
@@ -106,17 +111,24 @@ Sep 2021 – Apr 2023. Delivered Zoho business applications, JavaScript widgets,
 ## GitHub activity
 
 <p align="center">
-  <a href="https://github.com/askarthemasss#contribution-activity"><img alt="Sigil contribution heatmap, 48 weeks through December 29 2026" src=".sigil/heatmap.svg" width="100%"></a>
+  <a href="https://sigil-profile.vercel.app/"><img alt="Sigil contribution heatmap" src=".sigil/heatmap.svg" width="100%"></a>
 </p>
 <p align="center">
-  <a href="https://github.com/askarthemasss#contribution-activity"><img alt="Sigil contribution rhythm by weekday, 2026 through December 29" src=".sigil/rhythm-dial.svg" width="48%"></a>
-  <a href="https://github.com/askarthemasss?tab=repositories"><img alt="Public repository language distribution" src="https://gitshine.com/api/top-langs/?username=askarthemasss&amp;layout=compact&amp;theme=radical&amp;hide_border=true&amp;bg_color=0D1117&amp;title_color=A78BFA&amp;text_color=E2E8F0" width="48%"></a>
+  <a href="https://github.com/askarthemasss"><img alt="GitHub stats" src="https://gitshine.com/api?username=askarthemasss&amp;show_icons=true&amp;theme=tokyonight&amp;hide_border=true&amp;bg_color=0D1117&amp;title_color=A78BFA&amp;icon_color=F472B6&amp;text_color=E2E8F0" width="48%"></a>
+  <a href="https://github.com/askarthemasss#contribution-activity"><img alt="Contribution streak" src="https://streak-stats.demolab.com/?user=askarthemasss&amp;theme=tokyonight&amp;hide_border=true&amp;background=0D1117&amp;ring=A78BFA&amp;fire=F472B6&amp;currStreakLabel=A78BFA" width="48%"></a>
 </p>
 <p align="center">
-  <a href="https://github.com/askarthemasss#contribution-activity"><img alt="Recent GitHub public contribution activity graph" src="https://github-readme-activity-graph.vercel.app/graph?username=askarthemasss&amp;theme=github-compact&amp;hide_border=true" width="100%"></a>
+  <a href="https://sigil-profile.vercel.app/"><img alt="Sigil contribution rhythm by weekday" src=".sigil/rhythm-dial.svg" width="48%"></a>
+  <a href="https://github.com/askarthemasss?tab=repositories"><img alt="Public repository language distribution" src="https://gitshine.com/api/top-langs/?username=askarthemasss&amp;layout=compact&amp;theme=tokyonight&amp;hide_border=true&amp;bg_color=0D1117&amp;title_color=A78BFA&amp;text_color=E2E8F0" width="48%"></a>
+</p>
+<p align="center">
+  <a href="https://github.com/askarthemasss#contribution-activity"><img alt="Recent GitHub public contribution activity graph" src="https://github-readme-activity-graph.vercel.app/graph?username=askarthemasss&amp;theme=tokyo-night&amp;hide_border=true&amp;area=true" width="100%"></a>
+</p>
+<p align="center">
+  <a href="https://github.com/askarthemasss"><img alt="GitHub trophies" src="https://gitshine.com/trophy?username=askarthemasss&amp;theme=tokyonight&amp;no-frame=true&amp;column=7" width="100%"></a>
 </p>
 
-<sub>Two static cards rendered with <a href="https://github.com/askarthemasss/sigil/tree/d17894f41e6f6dd68fe52e28dc0711c983298db2">Sigil</a> from the actual <a href="https://github.com/users/askarthemasss/contributions?from=2026-01-01&amp;to=2026-12-31">public GitHub calendar</a>, captured 29 Dec 2026 UTC. Cards are snapshots, not live counters. Other public widgets may be cached; language mix is not a proficiency rating. <a href="https://sigil-cvt.pages.dev/studio">Build your own Sigil card</a>.</sub>
+<sub>Contribution heatmap and rhythm cards rendered with my own <a href="https://sigil-profile.vercel.app/">Sigil</a> — thirteen dark profile cards for any GitHub username. Other widgets are dark-themed public-data cards and may be cached; language mix is not a proficiency rating.</sub>
 
 ---
 
