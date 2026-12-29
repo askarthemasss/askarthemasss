@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="495" height="195" viewBox="0 0 495 195">
+  <defs>
+    <style>
+      @keyframes sg-fade-in {
+        from { opacity: 0; transform: translateY(6px); }
+        to   { opacity: 1; transform: translateY(0); }
+      }
+      @keyframes sg-breath {
+        0%, 100% { opacity: 0.75; }
+        50%       { opacity: 1; }
+      }
+      @keyframes sg-count-up {
+        from { opacity: 0; }
+        to   { opacity: 1; }
+      }
+      .sg-fade  { animation: sg-fade-in 0.5s cubic-bezier(0.2,0.8,0.2,1) both; }
+      .sg-breath{ animation: sg-breath 3s ease-in-out infinite; }
+    </style>
+  </defs>
+  <filter id="sg-glow" x="-20%" y="-20%" width="140%" height="140%">
+    <feGaussianBlur stdDeviation="3" result="blur"/>
+    <feColorMatrix type="matrix"
+      values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 18 -7" result="glow"/>
+    <feMerge><feMergeNode in="glow"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+  <filter id="sg-grain">
+    <feTurbulence type="fractalNoise" baseFrequency="0.65" numOctaves="3" stitchTiles="stitch"/>
+    <feColorMatrix type="saturate" values="0"/>
+    <feBlend in="SourceGraphic" mode="overlay" result="blend"/>
+    <feComposite in="blend" in2="SourceGraphic" operator="in"/>
+  </filter><rect width="495" height="195" rx="12" fill="#0b0a0c" stroke="#2e2a33" stroke-width="1"/><rect x="0" y="0" width="495" height="4" fill="#ff6a2b"/><circle cx="52" cy="56" r="28" fill="#16151a" stroke="#ff6a2b" stroke-width="1.5"/><text x="52" y="62" fill="#ff6a2b" font-size="22" font-weight="700" font-family="ui-monospace, SFMono-Regular, &#39;SF Mono&#39;, Menlo, Consolas, &#39;Liberation Mono&#39;, monospace" text-anchor="middle">M</text><text x="94" y="44" fill="#f3efe8" font-size="16" font-weight="600" font-family="ui-monospace, SFMono-Regular, &#39;SF Mono&#39;, Menlo, Consolas, &#39;Liberation Mono&#39;, monospace" text-anchor="start">Mohamed Askar</text><text x="94" y="62" fill="#7c766d" font-size="11" font-weight="normal" font-family="ui-monospace, SFMono-Regular, &#39;SF Mono&#39;, Menlo, Consolas, &#39;Liberation Mono&#39;, monospace" text-anchor="start">@askarthemasss</text><text x="24" y="106" fill="#f3efe8" font-size="12" font-weight="normal" font-family="ui-monospace, SFMono-Regular, &#39;SF Mono&#39;, Menlo, Consolas, &#39;Liberation Mono&#39;, monospace" text-anchor="start">Builds products &amp; AI systems · Software Engineer · Angular · TypeScript ...</text><rect x="24" y="136" width="105" height="34" rx="6" fill="#16151a" stroke="#2e2a33" stroke-width="1"/><text x="34" y="152" fill="#ff6a2b" font-size="12" font-weight="600" font-family="ui-monospace, SFMono-Regular, &#39;SF Mono&#39;, Menlo, Consolas, &#39;Liberation Mono&#39;, monospace" text-anchor="start">12</text><text x="34" y="164" fill="#7c766d" font-size="9" font-weight="normal" font-family="ui-monospace, SFMono-Regular, &#39;SF Mono&#39;, Menlo, Consolas, &#39;Liberation Mono&#39;, monospace" text-anchor="start">Followers</text><rect x="139" y="136" width="105" height="34" rx="6" fill="#16151a" stroke="#2e2a33" stroke-width="1"/><text x="149" y="152" fill="#ff6a2b" font-size="12" font-weight="600" font-family="ui-monospace, SFMono-Regular, &#39;SF Mono&#39;, Menlo, Consolas, &#39;Liberation Mono&#39;, monospace" text-anchor="start">5</text><text x="149" y="164" fill="#7c766d" font-size="9" font-weight="normal" font-family="ui-monospace, SFMono-Regular, &#39;SF Mono&#39;, Menlo, Consolas, &#39;Liberation Mono&#39;, monospace" text-anchor="start">Stars</text><rect x="254" y="136" width="105" height="34" rx="6" fill="#16151a" stroke="#2e2a33" stroke-width="1"/><text x="264" y="152" fill="#ff6a2b" font-size="12" font-weight="600" font-family="ui-monospace, SFMono-Regular, &#39;SF Mono&#39;, Menlo, Consolas, &#39;Liberation Mono&#39;, monospace" text-anchor="start">92</text><text x="264" y="164" fill="#7c766d" font-size="9" font-weight="normal" font-family="ui-monospace, SFMono-Regular, &#39;SF Mono&#39;, Menlo, Consolas, &#39;Liberation Mono&#39;, monospace" text-anchor="start">Repos</text></svg>

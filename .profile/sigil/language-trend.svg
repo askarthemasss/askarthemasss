@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="495" height="260" viewBox="0 0 495 260">
+  <defs>
+    <style>
+      @keyframes sg-fade-in {
+        from { opacity: 0; transform: translateY(6px); }
+        to   { opacity: 1; transform: translateY(0); }
+      }
+      @keyframes sg-breath {
+        0%, 100% { opacity: 0.75; }
+        50%       { opacity: 1; }
+      }
+      @keyframes sg-count-up {
+        from { opacity: 0; }
+        to   { opacity: 1; }
+      }
+      .sg-fade  { animation: sg-fade-in 0.5s cubic-bezier(0.2,0.8,0.2,1) both; }
+      .sg-breath{ animation: sg-breath 3s ease-in-out infinite; }
+    </style>
+  </defs>
+  <filter id="sg-glow" x="-20%" y="-20%" width="140%" height="140%">
+    <feGaussianBlur stdDeviation="3" result="blur"/>
+    <feColorMatrix type="matrix"
+      values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 18 -7" result="glow"/>
+    <feMerge><feMergeNode in="glow"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+  <filter id="sg-grain">
+    <feTurbulence type="fractalNoise" baseFrequency="0.65" numOctaves="3" stitchTiles="stitch"/>
+    <feColorMatrix type="saturate" values="0"/>
+    <feBlend in="SourceGraphic" mode="overlay" result="blend"/>
+    <feComposite in="blend" in2="SourceGraphic" operator="in"/>
+  </filter><rect width="495" height="260" rx="12" fill="#0b0a0c" stroke="#2e2a33" stroke-width="1"/><text x="24" y="34" fill="#f3efe8" font-size="15" font-weight="600" font-family="ui-monospace, SFMono-Regular, &#39;SF Mono&#39;, Menlo, Consolas, &#39;Liberation Mono&#39;, monospace" text-anchor="start">Language Trend</text><text x="471" y="34" fill="#7c766d" font-size="11" font-weight="normal" font-family="ui-monospace, SFMono-Regular, &#39;SF Mono&#39;, Menlo, Consolas, &#39;Liberation Mono&#39;, monospace" text-anchor="end">share by quarter</text><polygon points="40.0,208.0 124.4,208.0 208.8,208.0 293.2,66.0 377.6,137.0 462.0,151.2 462.0,208.0 377.6,208.0 293.2,208.0 208.8,208.0 124.4,208.0 40.0,208.0" fill="#3178c6" fill-opacity="0.75"><title>TypeScript</title></polygon><polygon points="40.0,208.0 124.4,160.7 208.8,160.7 293.2,66.0 377.6,83.8 462.0,151.2 462.0,151.2 377.6,137.0 293.2,66.0 208.8,208.0 124.4,208.0 40.0,208.0" fill="#f1e05a" fill-opacity="0.75"><title>JavaScript</title></polygon><polygon points="40.0,66.0 124.4,160.7 208.8,81.8 293.2,66.0 377.6,83.8 462.0,151.2 462.0,151.2 377.6,83.8 293.2,66.0 208.8,160.7 124.4,160.7 40.0,208.0" fill="#b07219" fill-opacity="0.75"><title>Java</title></polygon><polygon points="40.0,66.0 124.4,113.3 208.8,66.0 293.2,66.0 377.6,66.0 462.0,122.8 462.0,151.2 377.6,83.8 293.2,66.0 208.8,81.8 124.4,160.7 40.0,66.0" fill="#e34c26" fill-opacity="0.75"><title>HTML</title></polygon><polygon points="40.0,66.0 124.4,66.0 208.8,66.0 293.2,66.0 377.6,66.0 462.0,122.8 462.0,122.8 377.6,66.0 293.2,66.0 208.8,66.0 124.4,113.3 40.0,66.0" fill="#663399" fill-opacity="0.75"><title>CSS</title></polygon><line x1="40" y1="208" x2="462" y2="208" stroke="#2e2a33" stroke-width="1"/><text x="40" y="224" fill="#7c766d" font-size="8" font-weight="normal" font-family="ui-monospace, SFMono-Regular, &#39;SF Mono&#39;, Menlo, Consolas, &#39;Liberation Mono&#39;, monospace" text-anchor="middle">2022 Q1</text><text x="124.4" y="224" fill="#7c766d" font-size="8" font-weight="normal" font-family="ui-monospace, SFMono-Regular, &#39;SF Mono&#39;, Menlo, Consolas, &#39;Liberation Mono&#39;, monospace" text-anchor="middle">2022 Q4</text><text x="208.8" y="224" fill="#7c766d" font-size="8" font-weight="normal" font-family="ui-monospace, SFMono-Regular, &#39;SF Mono&#39;, Menlo, Consolas, &#39;Liberation Mono&#39;, monospace" text-anchor="middle">2023 Q1</text><text x="293.2" y="224" fill="#7c766d" font-size="8" font-weight="normal" font-family="ui-monospace, SFMono-Regular, &#39;SF Mono&#39;, Menlo, Consolas, &#39;Liberation Mono&#39;, monospace" text-anchor="middle">2023 Q2</text><text x="377.6" y="224" fill="#7c766d" font-size="8" font-weight="normal" font-family="ui-monospace, SFMono-Regular, &#39;SF Mono&#39;, Menlo, Consolas, &#39;Liberation Mono&#39;, monospace" text-anchor="middle">2026 Q3</text><text x="462" y="224" fill="#7c766d" font-size="8" font-weight="normal" font-family="ui-monospace, SFMono-Regular, &#39;SF Mono&#39;, Menlo, Consolas, &#39;Liberation Mono&#39;, monospace" text-anchor="middle">2026 Q4</text><rect x="40" y="46" width="10" height="10" rx="2" fill="#3178c6"/><text x="54" y="55" fill="#7c766d" font-size="10" font-weight="normal" font-family="ui-monospace, SFMono-Regular, &#39;SF Mono&#39;, Menlo, Consolas, &#39;Liberation Mono&#39;, monospace" text-anchor="start">TypeScript</text><rect x="128" y="46" width="10" height="10" rx="2" fill="#f1e05a"/><text x="142" y="55" fill="#7c766d" font-size="10" font-weight="normal" font-family="ui-monospace, SFMono-Regular, &#39;SF Mono&#39;, Menlo, Consolas, &#39;Liberation Mono&#39;, monospace" text-anchor="start">JavaScript</text><rect x="216" y="46" width="10" height="10" rx="2" fill="#b07219"/><text x="230" y="55" fill="#7c766d" font-size="10" font-weight="normal" font-family="ui-monospace, SFMono-Regular, &#39;SF Mono&#39;, Menlo, Consolas, &#39;Liberation Mono&#39;, monospace" text-anchor="start">Java</text><rect x="304" y="46" width="10" height="10" rx="2" fill="#e34c26"/><text x="318" y="55" fill="#7c766d" font-size="10" font-weight="normal" font-family="ui-monospace, SFMono-Regular, &#39;SF Mono&#39;, Menlo, Consolas, &#39;Liberation Mono&#39;, monospace" text-anchor="start">HTML</text><rect x="392" y="46" width="10" height="10" rx="2" fill="#663399"/><text x="406" y="55" fill="#7c766d" font-size="10" font-weight="normal" font-family="ui-monospace, SFMono-Regular, &#39;SF Mono&#39;, Menlo, Consolas, &#39;Liberation Mono&#39;, monospace" text-anchor="start">CSS</text><text x="24" y="246" fill="#7c766d" font-size="9" font-weight="normal" font-family="ui-monospace, SFMono-Regular, &#39;SF Mono&#39;, Menlo, Consolas, &#39;Liberation Mono&#39;, monospace" text-anchor="start">Approximation: top-repo language bytes bucketed by last-pushed quarter</text></svg>
