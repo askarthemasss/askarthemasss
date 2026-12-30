@@ -32,6 +32,28 @@ Outside work I ship small products in public, contribute to open source (includi
 
 ---
 
+## 🛠️ Tech stack
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=ts,js,angular,react,python,swift,tailwind,fastapi,nodejs,postgres,sqlite,firebase,docker,githubactions,cloudflare,vercel,jest,git,github,vscode&theme=dark&perline=10" alt="Tech stack icons"/>
+
+</div>
+
+**Languages & UI**  
+<img alt="TypeScript" src=".profile/skills/typescript.svg"> <img alt="JavaScript" src=".profile/skills/javascript.svg"> <img alt="Angular" src=".profile/skills/angular.svg"> <img alt="Signals & RxJS" src=".profile/skills/signals-rxjs.svg"> <img alt="NgRx" src=".profile/skills/ngrx.svg"> <img alt="React" src=".profile/skills/react.svg"> <img alt="Python" src=".profile/skills/python.svg"> <img alt="Swift" src=".profile/skills/swift.svg"> <img alt="Tailwind CSS" src=".profile/skills/tailwind-css.svg">
+
+**Backend & data**  
+<img alt="FastAPI" src=".profile/skills/fastapi.svg"> <img alt="Node.js" src=".profile/skills/node-js.svg"> <img alt="REST APIs" src=".profile/skills/rest-apis.svg"> <img alt="PostgreSQL" src=".profile/skills/postgresql.svg"> <img alt="SQLite" src=".profile/skills/sqlite.svg"> <img alt="Firebase" src=".profile/skills/firebase.svg"> <img alt="Background jobs" src=".profile/skills/background-jobs.svg">
+
+**Delivery & quality**  
+<img alt="Docker" src=".profile/skills/docker.svg"> <img alt="GitHub Actions" src=".profile/skills/github-actions.svg"> <img alt="Cloudflare" src=".profile/skills/cloudflare.svg"> <img alt="Vercel" src=".profile/skills/vercel.svg"> <img alt="Jest" src=".profile/skills/jest.svg"> <img alt="Azure DevOps" src=".profile/skills/azure-devops.svg">
+
+**AI agents & platforms I use daily**  
+<img alt="Muse" src=".profile/skills/muse.svg"> <img alt="ChatGPT Dot" src=".profile/skills/chatgpt-dot.svg"> <img alt="Grok Bot" src=".profile/skills/grok-bot.svg"> <img alt="Codex" src=".profile/skills/codex.svg"> <img alt="Claude Code" src=".profile/skills/claude-code.svg"> <img alt="Grok Build" src=".profile/skills/grok-build.svg"> <img alt="GitHub Copilot" src=".profile/skills/github-copilot.svg"> <img alt="Antigravity" src=".profile/skills/antigravity.svg"> <img alt="Google AI Studio" src=".profile/skills/google-ai-studio.svg"> <img alt="Lovable" src=".profile/skills/lovable.svg">
+
+---
+
 ## 🚀 What I've built
 
 ### [AIToolbox](https://devtoolbox-hub.pages.dev/) — an agent-first developer workbench
@@ -82,29 +104,20 @@ I don't just build agent systems — I run my whole workflow with them. **Muse**
 
 <sub>Agent engineering: RAG & hybrid retrieval · MCP & tool calling · agent orchestration · evals · guardrails & approvals · structured outputs</sub>
 
-**Engineering toolkit:** TypeScript · JavaScript · Angular (Signals, RxJS, NgRx) · React · Python · Swift · Tailwind CSS · FastAPI · Node.js · REST APIs · PostgreSQL · SQLite · Firebase · Docker · GitHub Actions · Cloudflare · Vercel · Jest · Azure DevOps
 
 ---
 
 ## 🌍 Open source
 
-Contributor since December 2026 — small, real fixes in real repos, reviewed properly. **11 merged PRs** so far, including **angular/angular**:
+<div align="center">
 
-| Repo | Contribution |
-|---|---|
-| [angular/angular #72729](https://github.com/angular/angular/pull/72729) | docs: runnable input/output binding test example |
-| [neomjs/neo #25424](https://github.com/neomjs/neo/pull/25424) | fix(form): fall back to supplied inputPattern |
-| [Stoobly/stoobly-agent #1079](https://github.com/Stoobly/stoobly-agent/pull/1079) | test(settings): retries rewind comment-only files |
-| [betterlib/typescript-bridge #163](https://github.com/betterlib/typescript-bridge/pull/163) | feat: export capability feature list |
-| [fukubie/StockLlama #411](https://github.com/fukubie/StockLlama/pull/411) | fix(ui): saved light theme before first paint |
-| [modelpath-dev/Distill #141](https://github.com/modelpath-dev/Distill/pull/141) | fix(init): reject empty --model |
-| [BeyteFlow/errlens #105](https://github.com/BeyteFlow/errlens/pull/105) | fix: preserve UTF-8 stack paths across stderr chunks |
-| [Marto69123/devstarter-check #8](https://github.com/Marto69123/devstarter-check/pull/8) | feat: publish JSON schema for configuration |
-| [ultradevx/oopsdex #1289](https://github.com/ultradevx/oopsdex/pull/1289) | docs: Angular NG0203 injection-context entry |
-| [danielmadii/tailwind-rtl-lint #22](https://github.com/danielmadii/tailwind-rtl-lint/pull/22) | fix: detect Angular single-class bindings |
-| [jeeem/chunk-reload #246](https://github.com/jeeem/chunk-reload/pull/246) | docs: Angular guide — my first merged external PR |
+[![Angular](https://img.shields.io/badge/angular%2Fangular-merged-DD0031?style=for-the-badge&logo=angular&logoColor=white)](https://github.com/angular/angular/pull/72729)
+[![Merged PRs](https://img.shields.io/badge/11_merged_PRs-upstream-22C55E?style=for-the-badge&logo=github&logoColor=white)](https://github.com/search?q=author%3Aaskarthemasss+is%3Apr+is%3Amerged&type=pullrequests)
+[![In progress](https://img.shields.io/badge/spartan_·_Taiga_·_NG--ZORRO_·_formly-in_progress-F59E0B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/askarthemasss)
 
-**In progress:** approved work in [spartan-ng](https://github.com/spartan-ng/spartan/pull/1996), open PRs in [Taiga UI](https://github.com/taiga-family/taiga-ui/pull/15701) and [NG-ZORRO](https://github.com/NG-ZORRO/ng-zorro-antd/pull/10122), and assigned [ngx-formly](https://github.com/ngx-formly/ngx-formly/issues/4310) issues.
+</div>
+
+Merged upstream in **angular/angular**, Neo, Stoobly, typescript-bridge, StockLlama, Distill, ErrLens, DevStarter, Oopsdex, tailwind-rtl-lint and chunk-reload — small, real fixes, reviewed properly. Currently contributing to spartan-ng, Taiga UI, NG-ZORRO and ngx-formly.
 
 ---
 
@@ -120,12 +133,14 @@ Intern → Member Technical Staff. Zoho-suite business apps, JavaScript widgets,
 
 ## ✍️ Writing & teaching
 
-- 📚 [**50 AI lessons (text)**](https://x.com/askarthemass/status/2135239983489561056) — AI for Software Engineers, Lessons 1–50 on X
-- 🎬 [**50 AI lessons (video)**](https://x.com/askarthemass/status/2135595284101230863) + [YouTube AI Course playlist](https://www.youtube.com/playlist?list=PLXnK82anLH5k)
-- 🦜 [**27 LangChain lessons**](https://x.com/askarthemass/status/2132263751957303510)
-- 🚀 [**Forward Deployed Engineering series**](https://x.com/askarthemass/status/2112794019365261591) — articles + EP00–EP15 videos
-- 📝 [**Article archive**](https://askar-codes.pages.dev/writing/) — Applied AI with LangChain · Engineering & data delivery
-- ▶️ [**Askar Codes on YouTube**](https://www.youtube.com/@askarcodes)
+<div align="center">
+
+[![50 AI Lessons](https://img.shields.io/badge/50_AI_Lessons-text_%2B_video-111827?style=for-the-badge&logo=x&logoColor=white)](https://x.com/askarthemass/status/2135239983489561056)
+[![LangChain](https://img.shields.io/badge/27_LangChain_Lessons-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)](https://x.com/askarthemass/status/2132263751957303510)
+[![FDE Series](https://img.shields.io/badge/Forward_Deployed_Engineering-series-6366F1?style=for-the-badge&logo=youtube&logoColor=white)](https://x.com/askarthemass/status/2112794019365261591)
+[![Articles](https://img.shields.io/badge/Article_Archive-read-0F766E?style=for-the-badge&logo=googlechrome&logoColor=white)](https://askar-codes.pages.dev/writing/)
+
+</div>
 
 ---
 
