@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src=".profile/sigil/overview.svg" alt="Mohamed Askar — GitHub overview" width="100%"/>
+
 # Mohamed Askar
 
 ### AI Engineer · Applied AI & Product Engineering
