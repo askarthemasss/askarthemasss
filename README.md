@@ -1,8 +1,12 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=180&color=0:0d1117,50:1e1b4b,100:312e81&text=Mohamed%20Askar&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=AI%20Engineer%20%C2%B7%20Applied%20AI%20%26%20Product%20Engineering&descSize=17&descAlignY=58&animation=fadeIn" width="100%" alt="Mohamed Askar"/>
+<img src=".profile/sigil/overview.svg" alt="Mohamed Askar — GitHub overview" width="100%"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=17&duration=2600&pause=900&color=818CF8&center=true&vCenter=true&width=720&lines=Building+useful+AI+systems%2C+end+to+end;Agents+%C2%B7+MCP+%C2%B7+RAG+%C2%B7+Angular+%C2%B7+TypeScript;Shipping+in+public+from+Chennai" alt="Typing intro"/>
+# Mohamed Askar
+
+### AI Engineer · Applied AI & Product Engineering
+
+**Building useful AI systems, end to end — from Chennai, in public.**
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-6366F1?style=for-the-badge&logo=googlechrome&logoColor=white)](https://askar-codes.pages.dev/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mohamed-askar-a-9370a1b2/)
@@ -14,7 +18,7 @@
 
 ## 👋 About me
 
-I'm **Askar** — a software engineer from Chennai building AI products in public. I turn models into useful tools: agent systems with approval gates, MCP servers, retrieval, and Angular frontends people actually enjoy. By day I build enterprise software at Agilysys; by night I ship open source and teach AI on X and YouTube.
+I'm **Askar** — a software engineer from Chennai building AI products in public. I turn models into useful tools: agent systems with approval gates, MCP servers, retrieval, and Angular frontends people actually enjoy. I build with AI every day — personal agents for planning and research, coding agents for scoped implementation, and my own MCP tools so agents can act, not just chat. Everything I ship is designed around transparency: what the model will do, what it costs, and proof it worked.
 
 > **Intent → approval → evidence.** AI should show what it's about to do, ask where it matters, and prove what happened.
 
@@ -115,7 +119,9 @@ One link for everything — link-in-bio with an MCP server agents can use.
 
 ## 🌍 Open source
 
-Merged upstream in **[angular/angular](https://github.com/angular/angular/pull/72729)** · [spartan-ng](https://github.com/spartan-ng/spartan) · [Taiga UI](https://github.com/taiga-family/taiga-ui) · [NG-ZORRO](https://github.com/NG-ZORRO/ng-zorro-antd) · [ngx-formly](https://github.com/ngx-formly/ngx-formly) · [Neo](https://github.com/neomjs/neo) · [Distill](https://github.com/modelpath-dev/Distill) · [ErrLens](https://github.com/BeyteFlow/errlens)
+I contribute small, reviewed fixes to the tools I use daily — merged upstream in **[angular/angular](https://github.com/angular/angular/pull/72729)** · [spartan-ng](https://github.com/spartan-ng/spartan) · [Taiga UI](https://github.com/taiga-family/taiga-ui) · [NG-ZORRO](https://github.com/NG-ZORRO/ng-zorro-antd) · [ngx-formly](https://github.com/ngx-formly/ngx-formly) · [Neo](https://github.com/neomjs/neo) · [Distill](https://github.com/modelpath-dev/Distill) · [ErrLens](https://github.com/BeyteFlow/errlens)
+
+Open source is where I learn in public: read the codebase, reproduce the issue, fix it properly, and leave tests behind. Angular core is the highlight so far — more coming.
 
 ## 📊 GitHub, drawn by [Sigil](https://sigil-profile.vercel.app/)
 
@@ -144,6 +150,5 @@ Merged upstream in **[angular/angular](https://github.com/angular/angular/pull/7
 
 [Portfolio](https://askar-codes.pages.dev/) · [X @askarthemass](https://x.com/askarthemass) · [YouTube](https://www.youtube.com/@askarcodes) · [LinkedIn](https://www.linkedin.com/in/mohamed-askar-a-9370a1b2/) · [mohamedaskar476@gmail.com](mailto:mohamedaskar476@gmail.com)
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=90&color=0:312e81,50:1e1b4b,100:0d1117&section=footer" width="100%" alt=""/>
 
 </div>
